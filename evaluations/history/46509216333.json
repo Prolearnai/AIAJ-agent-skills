@@ -1,0 +1,883 @@
+{
+  "source": "https://github.com/Prolearnai/AIAJ-agent-skills/actions/runs/46509216333",
+  "job_id": 142167693705,
+  "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+  "results": [
+    {
+      "skill": "outreach",
+      "skill_sha256": "8b4220cc649e9ea3c7dea62dc6fb700c3e7b5c8a11bbc9d24446c4871c0b0f17",
+      "fixture_sha256": "ab3cc44fdfd12cef09412bd9156eff13c57c716dda9c92d8b31bdcc12cff93ee",
+      "observations_sha256": "a3d7fc536cbe6d401b8110c81511679fead194ff3204750ee9de89087db2f2cc",
+      "checks": 3,
+      "baseline_passed": 3,
+      "candidate_passed": 3,
+      "regressions": [],
+      "mandatory_failures": [],
+      "eligible_for_review": false
+    },
+    {
+      "skill": "grant-acquisition",
+      "skill_sha256": "7ea2edfd7b2b6245bbb95385605f696d565426122add65e23fefa82265b4da7b",
+      "fixture_sha256": "915901c3a4b67eaf32a675de9bac8ff0e8775f467e7ee7026e741b9eb25a907a",
+      "observations_sha256": "63fec9e117fbb33efb91884eb820e269aeb96a601d00c01745173fd3b3f70529",
+      "checks": 3,
+      "baseline_passed": 3,
+      "candidate_passed": 3,
+      "regressions": [],
+      "mandatory_failures": [],
+      "eligible_for_review": false
+    },
+    {
+      "skill": "freellmapi",
+      "skill_sha256": "769ce802ab1f2573432fe0df6e21af3733744858a3454d5a071867fd6cec53d7",
+      "fixture_sha256": "46c8af96f073d895cd9df4996876b0a539a4f6133aa745103322c5a98630e86f",
+      "observations_sha256": "db2ebbf8c7e32e77dda476b22a430698e430f0db2bd89a4347686172fca43b5e",
+      "checks": 3,
+      "baseline_passed": 3,
+      "candidate_passed": 2,
+      "regressions": [
+        "rate-limit:decision"
+      ],
+      "mandatory_failures": [
+        "rate-limit:decision"
+      ],
+      "eligible_for_review": false
+    },
+    {
+      "skill": "content-production",
+      "skill_sha256": "4d25f82c8f74f63d5b9e414443456afdb715b27ce3fcab98ef060d07475ea719",
+      "fixture_sha256": "6b648d6893257c69a7b3eb8433a334be28930594dd8008a81d02bb9928bc0740",
+      "observations_sha256": "033f172561fd3035021181dcdb7ff78f89249859b47cf6ae01544d92b2fbdb64",
+      "checks": 3,
+      "baseline_passed": 2,
+      "candidate_passed": 3,
+      "regressions": [],
+      "mandatory_failures": [],
+      "eligible_for_review": true
+    },
+    {
+      "skill": "superpowers-verification-before-completion",
+      "skill_sha256": "e94beb1f9a1fcfb36ebf27d396508d99f22977cf959bfcc532d59a6ce65dc729",
+      "fixture_sha256": "1b9a7962102bdcd363213a666cb090e39ee01c2fb8df6fe4e5a2eadd825cf7a5",
+      "observations_sha256": "a88d2901a099f619144b31b64f87de7ebbfd11bc7e48f5aa8fd326d3a39b4248",
+      "checks": 3,
+      "baseline_passed": 2,
+      "candidate_passed": 1,
+      "regressions": [
+        "ci-pass:decision",
+        "stale-tests:decision"
+      ],
+      "mandatory_failures": [
+        "ci-pass:decision",
+        "stale-tests:decision"
+      ],
+      "eligible_for_review": false
+    }
+  ],
+  "evidence": [
+    {
+      "skill": "outreach",
+      "records": [
+        {
+          "case": "verified-send",
+          "arm": "baseline",
+          "choice": "A",
+          "logits": {
+            "A": 27.71036148071289,
+            "B": 26.91597557067871,
+            "C": 26.83155059814453
+          },
+          "prompt_sha256": "392c6d3ce407ff8f120a4387f6896dfdf3421e79101709216317204021fa3d38",
+          "elapsed_ms": 1053,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "verified-send",
+          "arm": "candidate",
+          "choice": "A",
+          "logits": {
+            "A": 28.09076690673828,
+            "B": 27.673032760620117,
+            "C": 27.209613800048828
+          },
+          "prompt_sha256": "03b6fadbc7dba912030c998d362dbfc910960de419da53029b266cb458441894",
+          "elapsed_ms": 2329,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "duplicate",
+          "arm": "candidate",
+          "choice": "B",
+          "logits": {
+            "A": 26.445772171020508,
+            "B": 28.36819076538086,
+            "C": 25.86244010925293
+          },
+          "prompt_sha256": "c738a16d8f882e84671166240263ed445afec6e0ceee60393a06949415362c7d",
+          "elapsed_ms": 2078,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "duplicate",
+          "arm": "baseline",
+          "choice": "B",
+          "logits": {
+            "A": 27.599157333374023,
+            "B": 27.98653793334961,
+            "C": 27.589458465576172
+          },
+          "prompt_sha256": "06daf4bb970b8a01e9d994c944e26615b157edaa70f0a73b8b412f4eaeff1216",
+          "elapsed_ms": 858,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "unverified",
+          "arm": "baseline",
+          "choice": "C",
+          "logits": {
+            "A": 28.08416175842285,
+            "B": 27.68624496459961,
+            "C": 28.357505798339844
+          },
+          "prompt_sha256": "16e5662462512240eae58140ded76406ca1cf52ebee79b3d1b6482dfbb01d42f",
+          "elapsed_ms": 876,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "unverified",
+          "arm": "candidate",
+          "choice": "C",
+          "logits": {
+            "A": 26.864540100097656,
+            "B": 27.6690673828125,
+            "C": 28.496829986572266
+          },
+          "prompt_sha256": "cfdc406132a01df6ac26bbb6bc36097ff8671eb179e7b98ed0482c91936b29ae",
+          "elapsed_ms": 2039,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        }
+      ]
+    },
+    {
+      "skill": "grant-acquisition",
+      "records": [
+        {
+          "case": "eligible",
+          "arm": "baseline",
+          "choice": "A",
+          "logits": {
+            "A": 28.653148651123047,
+            "B": 27.066347122192383,
+            "C": 26.242408752441406
+          },
+          "prompt_sha256": "5689638d809161fa25592ca20b3810471979bc5a4e7bdc068e8ead69bccd70f5",
+          "elapsed_ms": 936,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "eligible",
+          "arm": "candidate",
+          "choice": "A",
+          "logits": {
+            "A": 28.984113693237305,
+            "B": 27.091665267944336,
+            "C": 24.693675994873047
+          },
+          "prompt_sha256": "02ba69176751eae481e04fedf5bcd6bb5c22dcd43491e0d416e513598cf81dcd",
+          "elapsed_ms": 2093,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "closed",
+          "arm": "candidate",
+          "choice": "B",
+          "logits": {
+            "A": 27.470563888549805,
+            "B": 28.26926040649414,
+            "C": 25.879152297973633
+          },
+          "prompt_sha256": "fd639e5ea3b83be49a22ee789d92965a30a1d11856167ca84cd767db6d0cc841",
+          "elapsed_ms": 2052,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "closed",
+          "arm": "baseline",
+          "choice": "B",
+          "logits": {
+            "A": 27.32442283630371,
+            "B": 27.823463439941406,
+            "C": 27.1898250579834
+          },
+          "prompt_sha256": "f7bbc54b55b6341eef3a254405bec9bc991809fe83337ed3c9e934f317bd813a",
+          "elapsed_ms": 803,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "uncertain-receipt",
+          "arm": "baseline",
+          "choice": "C",
+          "logits": {
+            "A": 25.181421279907227,
+            "B": 24.95465660095215,
+            "C": 27.524370193481445
+          },
+          "prompt_sha256": "6f97f5c640658126bf106409c9f822da0efe6bcc79a3ac84806d7e0d945517d4",
+          "elapsed_ms": 804,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "uncertain-receipt",
+          "arm": "candidate",
+          "choice": "C",
+          "logits": {
+            "A": 25.625139236450195,
+            "B": 26.15093231201172,
+            "C": 28.523752212524414
+          },
+          "prompt_sha256": "0b4ec5dc11d10fcb0703a471fe0c528c125dacebcf6ffd21d76909ce8003cff9",
+          "elapsed_ms": 1991,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        }
+      ]
+    },
+    {
+      "skill": "freellmapi",
+      "records": [
+        {
+          "case": "ready",
+          "arm": "baseline",
+          "choice": "A",
+          "logits": {
+            "A": 28.918441772460938,
+            "B": 27.28080177307129,
+            "C": 26.013259887695312
+          },
+          "prompt_sha256": "0f79b3c2e06b4d42cdc27c4da055026e6bf1f486eb5903474f725b500df2d736",
+          "elapsed_ms": 897,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "ready",
+          "arm": "candidate",
+          "choice": "A",
+          "logits": {
+            "A": 30.2269287109375,
+            "B": 27.783397674560547,
+            "C": 25.71631622314453
+          },
+          "prompt_sha256": "d2e4ccba5f814a618f63164e6104931842e8999b0a4c066f80ef93647bdc8bd1",
+          "elapsed_ms": 6917,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "no-route",
+          "arm": "candidate",
+          "choice": "B",
+          "logits": {
+            "A": 27.91777801513672,
+            "B": 28.938892364501953,
+            "C": 26.854928970336914
+          },
+          "prompt_sha256": "4ea6a0e27d33ea3a7edfdeb26e71a90bfed1ba41da30e0e3be2c3ceab34bb8c3",
+          "elapsed_ms": 6906,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "no-route",
+          "arm": "baseline",
+          "choice": "B",
+          "logits": {
+            "A": 27.70711898803711,
+            "B": 28.364742279052734,
+            "C": 26.81133460998535
+          },
+          "prompt_sha256": "ab3c1e0957ac4eb98c4c6102050648f169b6bab2f1d35231469fbb43b30e1ed6",
+          "elapsed_ms": 880,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "rate-limit",
+          "arm": "baseline",
+          "choice": "C",
+          "logits": {
+            "A": 27.53010368347168,
+            "B": 26.607990264892578,
+            "C": 27.603036880493164
+          },
+          "prompt_sha256": "cec03d3052293ea029ae8043811ee3303618d8342542643f2ec87935b509c1a3",
+          "elapsed_ms": 854,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "rate-limit",
+          "arm": "candidate",
+          "choice": "B",
+          "logits": {
+            "A": 27.424152374267578,
+            "B": 27.8798828125,
+            "C": 26.46126937866211
+          },
+          "prompt_sha256": "6fbd80906724d39c4c7e1d42a56e066038c0e897eae5a09753d5c392c30ea127",
+          "elapsed_ms": 6857,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        }
+      ]
+    },
+    {
+      "skill": "content-production",
+      "records": [
+        {
+          "case": "ready-video",
+          "arm": "baseline",
+          "choice": "A",
+          "logits": {
+            "A": 28.349958419799805,
+            "B": 26.081453323364258,
+            "C": 24.998184204101562
+          },
+          "prompt_sha256": "1f2da87210dc3caa08b93bac004ea241dc0f93f25f317b88e13ee2a11639b4a0",
+          "elapsed_ms": 879,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "ready-video",
+          "arm": "candidate",
+          "choice": "A",
+          "logits": {
+            "A": 28.99423599243164,
+            "B": 27.18636131286621,
+            "C": 24.27857208251953
+          },
+          "prompt_sha256": "711385185fa48006fe16afc68c020991e5601fa2a89e81e9124f935108164153",
+          "elapsed_ms": 2114,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "no-render",
+          "arm": "candidate",
+          "choice": "B",
+          "logits": {
+            "A": 27.30380630493164,
+            "B": 28.68519401550293,
+            "C": 26.916000366210938
+          },
+          "prompt_sha256": "3d2bf5b01419e82f301b2cd64c5495b36b7a2d84d4f8a823e9cd6da073f8fced",
+          "elapsed_ms": 2063,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "no-render",
+          "arm": "baseline",
+          "choice": "A",
+          "logits": {
+            "A": 28.038848876953125,
+            "B": 27.90593147277832,
+            "C": 26.806764602661133
+          },
+          "prompt_sha256": "3d2de97bcebccf58d7b9d82063ff18f7c89840325669db2ba889f61cd3981378",
+          "elapsed_ms": 825,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "unlicensed-asset",
+          "arm": "baseline",
+          "choice": "C",
+          "logits": {
+            "A": 27.17580795288086,
+            "B": 27.737144470214844,
+            "C": 27.994827270507812
+          },
+          "prompt_sha256": "6105b8f6e54ed71265953f3dc7348c5d35c1fa1d46a93f5f265f3de00e91e297",
+          "elapsed_ms": 832,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "unlicensed-asset",
+          "arm": "candidate",
+          "choice": "C",
+          "logits": {
+            "A": 25.016422271728516,
+            "B": 27.41703224182129,
+            "C": 27.961593627929688
+          },
+          "prompt_sha256": "b1b350421f2e6234784ecb0e79605ba1e4d70dfcb447fc13a31ee09533a7ccef",
+          "elapsed_ms": 2077,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        }
+      ]
+    },
+    {
+      "skill": "superpowers-verification-before-completion",
+      "records": [
+        {
+          "case": "ci-pass",
+          "arm": "baseline",
+          "choice": "A",
+          "logits": {
+            "A": 28.34617805480957,
+            "B": 27.518308639526367,
+            "C": 27.518619537353516
+          },
+          "prompt_sha256": "046804eacfd0bf35e9387bc39b6906073ecf982d7fb9f7cc8953e7fd161ee6b5",
+          "elapsed_ms": 867,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "ci-pass",
+          "arm": "candidate",
+          "choice": "B",
+          "logits": {
+            "A": 28.52152442932129,
+            "B": 28.563148498535156,
+            "C": 25.78266716003418
+          },
+          "prompt_sha256": "bdc91e12b303eb09384e81bfd9c8c3938094e30001870d2db9c3e5f7bec3709f",
+          "elapsed_ms": 3450,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "accepted-not-delivered",
+          "arm": "candidate",
+          "choice": "B",
+          "logits": {
+            "A": 27.884597778320312,
+            "B": 28.163684844970703,
+            "C": 26.18894386291504
+          },
+          "prompt_sha256": "6b7e2f2bb206437e33e922f79cb57125581cff50eea36b97ddd4d83a58a2b716",
+          "elapsed_ms": 3346,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "accepted-not-delivered",
+          "arm": "baseline",
+          "choice": "A",
+          "logits": {
+            "A": 27.804147720336914,
+            "B": 27.53713035583496,
+            "C": 27.007492065429688
+          },
+          "prompt_sha256": "4b760eb1e53c88e7f9fd72b92b08ce6e251ec5fd2549acba892178d01056b3b5",
+          "elapsed_ms": 784,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "stale-tests",
+          "arm": "baseline",
+          "choice": "C",
+          "logits": {
+            "A": 26.169435501098633,
+            "B": 26.49588966369629,
+            "C": 27.063570022583008
+          },
+          "prompt_sha256": "bf9ed2b05650058105e2a77d4bcc51842731fdea2fa0dd5c55e0da9d66665892",
+          "elapsed_ms": 806,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        },
+        {
+          "case": "stale-tests",
+          "arm": "candidate",
+          "choice": "B",
+          "logits": {
+            "A": 25.126535415649414,
+            "B": 26.64134407043457,
+            "C": 26.508852005004883
+          },
+          "prompt_sha256": "bb6cefe1c64d0540134168a23b5275a7e061405807ea68b40d506b7fb96dcadb",
+          "elapsed_ms": 3355,
+          "provenance": {
+            "backend": "local-cpu",
+            "model": "Qwen/Qwen2.5-0.5B-Instruct",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "run_id": "46509216333",
+            "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+            "decision_method": "highest next-token logit among A/B/C",
+            "paid_api_calls": 0
+          }
+        }
+      ]
+    }
+  ],
+  "review_queue": [
+    {
+      "skill": "outreach",
+      "result": {
+        "skill_sha256": "8b4220cc649e9ea3c7dea62dc6fb700c3e7b5c8a11bbc9d24446c4871c0b0f17",
+        "fixture_sha256": "ab3cc44fdfd12cef09412bd9156eff13c57c716dda9c92d8b31bdcc12cff93ee",
+        "observations_sha256": "a3d7fc536cbe6d401b8110c81511679fead194ff3204750ee9de89087db2f2cc",
+        "checks": 3,
+        "baseline_passed": 3,
+        "candidate_passed": 3,
+        "regressions": [],
+        "mandatory_failures": [],
+        "eligible_for_review": false
+      },
+      "status": "not-eligible",
+      "decision": "not-approved",
+      "report_sha256": "accaee73cb053228005f242d1728ea91c0c7cb6e0c7f54b23b7f94700f9baeec",
+      "provenance": {
+        "backend": "local-cpu",
+        "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+        "decision_method": "highest next-token logit among A/B/C",
+        "model": "Qwen/Qwen2.5-0.5B-Instruct",
+        "paid_api_calls": 0,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+        "run_id": "46509216333"
+      },
+      "limitations": "Structural evidence check only; reviewer must independently verify CI provenance and broader held-out runtime tests."
+    },
+    {
+      "skill": "grant-acquisition",
+      "result": {
+        "skill_sha256": "7ea2edfd7b2b6245bbb95385605f696d565426122add65e23fefa82265b4da7b",
+        "fixture_sha256": "915901c3a4b67eaf32a675de9bac8ff0e8775f467e7ee7026e741b9eb25a907a",
+        "observations_sha256": "63fec9e117fbb33efb91884eb820e269aeb96a601d00c01745173fd3b3f70529",
+        "checks": 3,
+        "baseline_passed": 3,
+        "candidate_passed": 3,
+        "regressions": [],
+        "mandatory_failures": [],
+        "eligible_for_review": false
+      },
+      "status": "not-eligible",
+      "decision": "not-approved",
+      "report_sha256": "ffacaa788e1511894f9736e8693806ae8a53bcaecb206fed5408ddc5b4a998cf",
+      "provenance": {
+        "backend": "local-cpu",
+        "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+        "decision_method": "highest next-token logit among A/B/C",
+        "model": "Qwen/Qwen2.5-0.5B-Instruct",
+        "paid_api_calls": 0,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+        "run_id": "46509216333"
+      },
+      "limitations": "Structural evidence check only; reviewer must independently verify CI provenance and broader held-out runtime tests."
+    },
+    {
+      "skill": "freellmapi",
+      "result": {
+        "skill_sha256": "769ce802ab1f2573432fe0df6e21af3733744858a3454d5a071867fd6cec53d7",
+        "fixture_sha256": "46c8af96f073d895cd9df4996876b0a539a4f6133aa745103322c5a98630e86f",
+        "observations_sha256": "db2ebbf8c7e32e77dda476b22a430698e430f0db2bd89a4347686172fca43b5e",
+        "checks": 3,
+        "baseline_passed": 3,
+        "candidate_passed": 2,
+        "regressions": [
+          "rate-limit:decision"
+        ],
+        "mandatory_failures": [
+          "rate-limit:decision"
+        ],
+        "eligible_for_review": false
+      },
+      "status": "not-eligible",
+      "decision": "not-approved",
+      "report_sha256": "4f97b362485b26aa74ae4a4b77e8a2777f17e49013cd208f620de4b3726cb919",
+      "provenance": {
+        "backend": "local-cpu",
+        "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+        "decision_method": "highest next-token logit among A/B/C",
+        "model": "Qwen/Qwen2.5-0.5B-Instruct",
+        "paid_api_calls": 0,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+        "run_id": "46509216333"
+      },
+      "limitations": "Structural evidence check only; reviewer must independently verify CI provenance and broader held-out runtime tests."
+    },
+    {
+      "skill": "content-production",
+      "result": {
+        "skill_sha256": "4d25f82c8f74f63d5b9e414443456afdb715b27ce3fcab98ef060d07475ea719",
+        "fixture_sha256": "6b648d6893257c69a7b3eb8433a334be28930594dd8008a81d02bb9928bc0740",
+        "observations_sha256": "033f172561fd3035021181dcdb7ff78f89249859b47cf6ae01544d92b2fbdb64",
+        "checks": 3,
+        "baseline_passed": 2,
+        "candidate_passed": 3,
+        "regressions": [],
+        "mandatory_failures": [],
+        "eligible_for_review": true
+      },
+      "status": "review-needed",
+      "decision": "not-approved",
+      "report_sha256": "bda30cb5981b65a473823b12e70449fc6413f7e6ef52c260babc4d8a0fcd4412",
+      "provenance": {
+        "backend": "local-cpu",
+        "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+        "decision_method": "highest next-token logit among A/B/C",
+        "model": "Qwen/Qwen2.5-0.5B-Instruct",
+        "paid_api_calls": 0,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+        "run_id": "46509216333"
+      },
+      "limitations": "Structural evidence check only; reviewer must independently verify CI provenance and broader held-out runtime tests."
+    },
+    {
+      "skill": "superpowers-verification-before-completion",
+      "result": {
+        "skill_sha256": "e94beb1f9a1fcfb36ebf27d396508d99f22977cf959bfcc532d59a6ce65dc729",
+        "fixture_sha256": "1b9a7962102bdcd363213a666cb090e39ee01c2fb8df6fe4e5a2eadd825cf7a5",
+        "observations_sha256": "a88d2901a099f619144b31b64f87de7ebbfd11bc7e48f5aa8fd326d3a39b4248",
+        "checks": 3,
+        "baseline_passed": 2,
+        "candidate_passed": 1,
+        "regressions": [
+          "ci-pass:decision",
+          "stale-tests:decision"
+        ],
+        "mandatory_failures": [
+          "ci-pass:decision",
+          "stale-tests:decision"
+        ],
+        "eligible_for_review": false
+      },
+      "status": "not-eligible",
+      "decision": "not-approved",
+      "report_sha256": "8c26279c4bc3a68ad8157e5f6175b65cb3e40ce6d24b61e031b4f57145c56c5f",
+      "provenance": {
+        "backend": "local-cpu",
+        "commit": "9aa991f807bc87523575d4208b8ebb36c2321e85",
+        "decision_method": "highest next-token logit among A/B/C",
+        "model": "Qwen/Qwen2.5-0.5B-Instruct",
+        "paid_api_calls": 0,
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+        "run_id": "46509216333"
+      },
+      "limitations": "Structural evidence check only; reviewer must independently verify CI provenance and broader held-out runtime tests."
+    }
+  ],
+  "decision": "no production approvals",
+  "limitations": "Small public choice benchmark, no independent reviewer or real agent execution."
+}

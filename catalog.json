@@ -90,7 +90,7 @@
       "description": "Configure, evaluate and troubleshoot FreeLLMAPI inference routing and free-tier model access.",
       "path": "skills/freellmapi/SKILL.md",
       "status": "candidate",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "source": {
         "url": "https://github.com/tashfeenahmed/freellmapi",
         "license": "MIT",
@@ -549,7 +549,7 @@
       "description": "Require fresh, direct acceptance evidence before reporting work completed, fixed, deployed or passing.",
       "path": "skills/superpowers-verification-before-completion/SKILL.md",
       "status": "candidate",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "source": {
         "url": "https://github.com/obra/superpowers",
         "commit": "22f0b463e7a5e579904dd6211a520321035526f7",

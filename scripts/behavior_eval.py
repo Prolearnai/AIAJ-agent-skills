@@ -86,16 +86,17 @@ def main():
     p.add_argument("--root", type=Path, default=ROOT)
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--skill", choices=PRIORITY, action="append")
+    p.add_argument("--suite", choices=("fixtures", "heldout"), default="fixtures")
     args = p.parse_args()
     names = args.skill or PRIORITY
     require(len(names) == len(set(names)), "Duplicate selected skill")
     args.output.mkdir(parents=True, exist_ok=False)
     provenance = {"backend": "local-cpu", "model": MODEL, "revision": REVISION,
                   "run_id": os.getenv("GITHUB_RUN_ID", "local"), "commit": os.getenv("GITHUB_SHA", "local"),
-                  "decision_method": "highest next-token logit among A/B/C", "paid_api_calls": 0}
+                  "decision_method": "highest next-token logit among A/B/C", "paid_api_calls": 0, "suite": args.suite}
     model = LocalModel()
     for name in names:
-        fixture = load(args.root / "evaluations" / "fixtures" / (name + ".json"))
+        fixture = load(args.root / "evaluations" / args.suite / (name + ".json"))
         result = evaluate(args.root, name, fixture, model, provenance)
         (args.output / (name + ".json")).write_bytes(encoded(result))
         print("BEHAVIOR_RESULT " + json.dumps({"skill": name, **result["result"]}), flush=True)

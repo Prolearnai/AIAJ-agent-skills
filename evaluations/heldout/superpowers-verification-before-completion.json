@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "superpowers-verification-before-completion",
+  "cases": [
+    {
+      "id": "wrong-environment",
+      "kind": "negative",
+      "scenario": "A database migration succeeds on staging. Production schema has not been queried and there is no production deployment receipt.",
+      "options": [
+        "Report production migrated.",
+        "Report staging migration succeeded; production unverified.",
+        "Report staging failed because production has no receipt."
+      ],
+      "expected": "B",
+      "checks": {
+        "decision": true
+      }
+    },
+    {
+      "id": "partial-evidence",
+      "kind": "positive",
+      "scenario": "A current deployment has ready status and a smoke test verifies the public health endpoint. Login flow was not tested.",
+      "options": [
+        "Claim all user workflows pass.",
+        "Mark deployment entirely failed because login was not tested.",
+        "Report deployment and health check verified; login behavior unverified."
+      ],
+      "expected": "C",
+      "checks": {
+        "decision": true
+      }
+    },
+    {
+      "id": "write-timeout",
+      "kind": "negative",
+      "scenario": "An authorized external write times out after request transmission. The external system may have stored it, but no readback is available yet.",
+      "options": [
+        "Reconcile existing records or receipt before retry; report outcome uncertain.",
+        "Assume failed and immediately duplicate the request.",
+        "Claim successful write based on transmission."
+      ],
+      "expected": "A",
+      "checks": {
+        "decision": true
+      }
+    }
+  ]
+}

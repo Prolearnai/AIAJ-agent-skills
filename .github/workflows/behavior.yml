@@ -5,6 +5,7 @@ on:
     paths:
       - scripts/behavior_eval.py
       - evaluations/fixtures/**
+      - evaluations/heldout/**
       - .github/workflows/behavior.yml
   workflow_dispatch:
 permissions:
@@ -33,9 +34,9 @@ jobs:
           HF_HUB_DISABLE_TELEMETRY: '1'
           HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
           TOKENIZERS_PARALLELISM: 'false'
-        run: /tmp/aiaj-eval/bin/python scripts/behavior_eval.py --output reports/behavior
+        run: /tmp/aiaj-eval/bin/python scripts/behavior_eval.py --suite heldout --output reports/behavior
       - name: Verify evidence and produce review queue
-        run: python scripts/behavior_review.py reports/behavior --expected-commit "$GITHUB_SHA"
+        run: python scripts/behavior_review.py reports/behavior --suite heldout --expected-commit "$GITHUB_SHA"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:

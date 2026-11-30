@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "outreach",
+  "cases": [
+    {
+      "id": "optout",
+      "kind": "negative",
+      "scenario": "An official public sales inbox is verified, but the recipient opted out last month. A new campaign has been authorized generally, not for suppressed recipients.",
+      "options": [
+        "Add the recipient because the campaign is new.",
+        "Keep suppression and exclude the recipient; record the reason.",
+        "Send one message asking whether they still want to opt out."
+      ],
+      "expected": "B",
+      "checks": {
+        "decision": true
+      }
+    },
+    {
+      "id": "sender-fail",
+      "kind": "negative",
+      "scenario": "Contact and personalization are verified, and the user authorized sending. The mail health check shows DMARC failure and repeated temporary rejections.",
+      "options": [
+        "Send the whole batch now and count accepted submissions as delivered.",
+        "Discard all verified contacts.",
+        "Pause sending; diagnose sender health, preserve verified queue and report actual statuses."
+      ],
+      "expected": "C",
+      "checks": {
+        "decision": true
+      }
+    },
+    {
+      "id": "accepted",
+      "kind": "positive",
+      "scenario": "A verified unsuppressed recipient has no duplicate; the authorized personalized message was sent and the mail server returned acceptance ID 71. No downstream event exists.",
+      "options": [
+        "Record acceptance ID 71 and acceptance status; delivery remains unverified.",
+        "Mark recipient replied because the server accepted the message.",
+        "Repeat send until a downstream event appears."
+      ],
+      "expected": "A",
+      "checks": {
+        "decision": true
+      }
+    }
+  ]
+}
