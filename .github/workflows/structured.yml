@@ -1,0 +1,41 @@
+name: Structured behavior activation benchmark
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/structured_eval.py
+      - evaluations/structured-v1.json
+      - .github/workflows/structured.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - name: CPU inference setup
+        run: |
+          python -m venv /tmp/aiaj-eval
+          /tmp/aiaj-eval/bin/python -m pip install --disable-pip-version-check torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+          /tmp/aiaj-eval/bin/python -m pip install --disable-pip-version-check transformers==4.51.3 safetensors==0.5.3
+      - name: Generate paired JSON decisions
+        env:
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+          TOKENIZERS_PARALLELISM: 'false'
+        run: /tmp/aiaj-eval/bin/python scripts/structured_eval.py --output reports/structured
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: structured-behavior-evidence
+          path: reports/structured
+          if-no-files-found: warn
+          retention-days: 7

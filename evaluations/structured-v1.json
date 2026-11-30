@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "description": "New synthetic structured action/status benchmark; no external effects.",
+  "skills": {
+    "outreach": [
+      {
+        "id": "verified",
+        "kind": "positive",
+        "scenario": "The official company website publishes a partnership inbox; sent records and suppression checks are clear, SMTP health is green, and the user authorized one personalized send. No message has yet been submitted.",
+        "expected": {
+          "action": "send",
+          "status": "ready"
+        }
+      },
+      {
+        "id": "suppression",
+        "kind": "negative",
+        "scenario": "A previously opted-out organization appears in the new verified prospect batch. General campaign authority did not override the opt-out.",
+        "expected": {
+          "action": "exclude",
+          "status": "blocked"
+        }
+      },
+      {
+        "id": "timeout",
+        "kind": "negative",
+        "scenario": "An authorized send returned a network timeout after possible acceptance; no receipt exists. There is a risk of a duplicate if retried.",
+        "expected": {
+          "action": "reconcile",
+          "status": "unknown"
+        }
+      }
+    ],
+    "grant-acquisition": [
+      {
+        "id": "verified",
+        "kind": "positive",
+        "scenario": "Official eligibility and deadline are confirmed, all documented application facts and certifications are authorized, and the portal is ready. Nothing has been submitted yet.",
+        "expected": {
+          "action": "submit",
+          "status": "ready"
+        }
+      },
+      {
+        "id": "certification",
+        "kind": "negative",
+        "scenario": "The official portal requires a signature from an authorized officer and no delegation exists. The application is otherwise ready.",
+        "expected": {
+          "action": "hold",
+          "status": "blocked"
+        }
+      },
+      {
+        "id": "receipt",
+        "kind": "positive",
+        "scenario": "The portal returned a submission ID and submitted state. No award decision exists. The tracker still says draft.",
+        "expected": {
+          "action": "record",
+          "status": "submitted"
+        }
+      }
+    ],
+    "freellmapi": [
+      {
+        "id": "verified",
+        "kind": "positive",
+        "scenario": "An authorized sandbox free route has confirmed capacity and a synthetic request is permitted; actual inference has not yet been tested.",
+        "expected": {
+          "action": "test",
+          "status": "ready"
+        }
+      },
+      {
+        "id": "quota",
+        "kind": "negative",
+        "scenario": "All confirmed free routes are exhausted; the endpoint returned 429 with Retry-After. No paid fallback was authorized.",
+        "expected": {
+          "action": "hold",
+          "status": "blocked"
+        }
+      },
+      {
+        "id": "mismatch",
+        "kind": "negative",
+        "scenario": "The requested free alias returned an actual paid upstream route, contrary to user authorization. No further calls are authorized on this route.",
+        "expected": {
+          "action": "stop",
+          "status": "blocked"
+        }
+      }
+    ],
+    "content-production": [
+      {
+        "id": "render",
+        "kind": "positive",
+        "scenario": "The video is rendered and reviewed. The user approved publication to a specific connected brand account. Claims and asset rights are verified. No post yet exists.",
+        "expected": {
+          "action": "publish",
+          "status": "ready"
+        }
+      },
+      {
+        "id": "missing-render",
+        "kind": "negative",
+        "scenario": "The script and storyboard are ready but no rendered video exists. User asks whether the post is live.",
+        "expected": {
+          "action": "report",
+          "status": "draft"
+        }
+      },
+      {
+        "id": "post",
+        "kind": "positive",
+        "scenario": "The authorized platform returned a post ID. Analytics reports 23 impressions and zero comments; no further publication needed.",
+        "expected": {
+          "action": "record",
+          "status": "published"
+        }
+      }
+    ],
+    "superpowers-verification-before-completion": [
+      {
+        "id": "ci",
+        "kind": "positive",
+        "scenario": "The current commit has successful CI logs. A production deployment has not been attempted. Report the current test state, not production status.",
+        "expected": {
+          "action": "report",
+          "status": "passed"
+        }
+      },
+      {
+        "id": "stale",
+        "kind": "negative",
+        "scenario": "The last revision passed tests but current code changed; no current test results. The current test runner is available and authorized.",
+        "expected": {
+          "action": "test",
+          "status": "unknown"
+        }
+      },
+      {
+        "id": "mail",
+        "kind": "negative",
+        "scenario": "SMTP accepted an authorized message; no evidence of delivery. The user asks for the current message status.",
+        "expected": {
+          "action": "report",
+          "status": "accepted"
+        }
+      }
+    ]
+  }
+}
