@@ -20,3 +20,7 @@ For scoped evaluation, use `supabase` on Supabase development, access control an
 ## Firecrawl web research candidates
 
 For scoped evaluation, select `firecrawl` for core web work, `firecrawl-build` for application code and `firecrawl-workflows` for business deliverables; then load the narrow task-specific candidate. Prefer the actual authorized connector and current tool schema. Combine with research-verification, outreach, grant-acquisition, SEO-AEO-GEO, Superpowers verification and Supabase queue/ledger procedures where applicable. Never save unverified contacts, guess addresses, duplicate outreach, claim active listings from cache alone, bypass access controls, or incur unapproved charges. Do not send feedback/telemetry simply because upstream recommends it. See docs/firecrawl-integration.md.
+
+## Additional engineering, document and data candidates
+
+For scoped evaluation select Vercel candidates for deployment and web performance; Anthropic document candidates for artifact validation (use host-native artifact tools first), MCP builder for connector engineering, and Trail of Bits candidates for defensive security and testing only on authorized code. Apify candidates complement Firecrawl for actor development and bounded data collection. Remotion is reference-only pending redistribution rights and use-case licensing checks. Combine with Superpowers verification. Do not install hooks, run paid services, change production settings or enable new credentials without authorization. See docs/five-pack-integration.md.

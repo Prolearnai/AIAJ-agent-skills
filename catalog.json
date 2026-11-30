@@ -1105,6 +1105,511 @@
         "blob": "3aaba551c0b90d98c6691588761a13c126788522",
         "path": "skills/workflows/firecrawl-workflows/SKILL.md"
       }
+    },
+    {
+      "name": "vercel-composition-patterns",
+      "description": "Design maintainable React component APIs and reusable composition patterns.",
+      "path": "skills/vercel-composition-patterns/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/vercel-labs/agent-skills",
+        "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+        "license": "MIT (README declaration)",
+        "blob": "d07025bf943345bc1cf15eb923594f889ff881f0",
+        "path": "skills/composition-patterns/SKILL.md"
+      }
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "description": "Optimize React and Next.js data flow, bundles and rendering using measured performance.",
+      "path": "skills/vercel-react-best-practices/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/vercel-labs/agent-skills",
+        "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+        "license": "MIT (README declaration)",
+        "blob": "237988de4a66dd8a71d30a2c24ebe1a86b58d04e",
+        "path": "skills/react-best-practices/SKILL.md"
+      }
+    },
+    {
+      "name": "vercel-react-native-skills",
+      "description": "Develop and diagnose React Native and Expo mobile applications.",
+      "path": "skills/vercel-react-native-skills/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/vercel-labs/agent-skills",
+        "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+        "license": "MIT (README declaration)",
+        "blob": "73401865dd7440a43c5243b107a3763e0d2f4aae",
+        "path": "skills/react-native-skills/SKILL.md"
+      }
+    },
+    {
+      "name": "vercel-react-view-transitions",
+      "description": "Implement accessible view transitions and shared-element motion in supported React and Next.js versions.",
+      "path": "skills/vercel-react-view-transitions/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/vercel-labs/agent-skills",
+        "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+        "license": "MIT (README declaration)",
+        "blob": "665db73fe55b2504d1123857f14606472cdefd0a",
+        "path": "skills/react-view-transitions/SKILL.md"
+      }
+    },
+    {
+      "name": "vercel-deployment",
+      "description": "Deploy authorized applications to the correct Vercel project and verify resulting deployment.",
+      "path": "skills/vercel-deployment/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/vercel-labs/agent-skills",
+        "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+        "license": "MIT (README declaration)",
+        "blob": "f3bb68ba31294f0edf81fdb326ddc2666a24e0e0",
+        "path": "skills/deploy-to-vercel/SKILL.md"
+      }
+    },
+    {
+      "name": "vercel-cli-with-tokens",
+      "description": "Manage Vercel through authorized token-based CLI workflows without exposing credentials.",
+      "path": "skills/vercel-cli-with-tokens/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/vercel-labs/agent-skills",
+        "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+        "license": "MIT (README declaration)",
+        "blob": "814423d0c40f56853e0f4f2f64d03a02266dadf4",
+        "path": "skills/vercel-cli-with-tokens/SKILL.md"
+      }
+    },
+    {
+      "name": "vercel-optimize",
+      "description": "Investigate Vercel costs, performance and reliability using observed project telemetry.",
+      "path": "skills/vercel-optimize/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/vercel-labs/agent-skills",
+        "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+        "license": "MIT (README declaration)",
+        "blob": "c8a6d6d7075b2cc3f7921da89de86e6926f78985",
+        "path": "skills/vercel-optimize/SKILL.md"
+      }
+    },
+    {
+      "name": "vercel-web-design-guidelines",
+      "description": "Audit web interfaces for accessibility, usability and responsive behavior.",
+      "path": "skills/vercel-web-design-guidelines/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/vercel-labs/agent-skills",
+        "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+        "license": "MIT (README declaration)",
+        "blob": "6e67f6e080d104973fe89a7903464c74d980edca",
+        "path": "skills/web-design-guidelines/SKILL.md"
+      }
+    },
+    {
+      "name": "anthropic-docx",
+      "description": "Create and edit Word documents with preserved structure, layout and validated output.",
+      "path": "skills/anthropic-docx/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/anthropics/skills",
+        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "license": "Apache-2.0",
+        "blob": "a95379e1bb058bbca8c51edbd30de4d31ae4785b",
+        "path": "skills/docx/SKILL.md"
+      }
+    },
+    {
+      "name": "anthropic-pdf",
+      "description": "Process and create PDFs with page-level evidence, accurate extraction and visual quality checks.",
+      "path": "skills/anthropic-pdf/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/anthropics/skills",
+        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "license": "Apache-2.0",
+        "blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2",
+        "path": "skills/pdf/SKILL.md"
+      }
+    },
+    {
+      "name": "anthropic-pptx",
+      "description": "Create, inspect and revise presentations with editable slide structure and visual quality assurance.",
+      "path": "skills/anthropic-pptx/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/anthropics/skills",
+        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "license": "Apache-2.0",
+        "blob": "6857031b6d9942039b9fe1871887910e8f5c5ff5",
+        "path": "skills/pptx/SKILL.md"
+      }
+    },
+    {
+      "name": "anthropic-xlsx",
+      "description": "Create and repair spreadsheets with formula integrity, data validation and reconciled totals.",
+      "path": "skills/anthropic-xlsx/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/anthropics/skills",
+        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "license": "Apache-2.0",
+        "blob": "419ecd344b776826107eef93a9727af3772cb755",
+        "path": "skills/xlsx/SKILL.md"
+      }
+    },
+    {
+      "name": "anthropic-mcp-builder",
+      "description": "Design and evaluate secure Model Context Protocol servers for authorized external integrations.",
+      "path": "skills/anthropic-mcp-builder/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/anthropics/skills",
+        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "license": "Apache-2.0",
+        "blob": "d61a9056202a0f8b2d064c896e62f415c45b1bf1",
+        "path": "skills/mcp-builder/SKILL.md"
+      }
+    },
+    {
+      "name": "anthropic-webapp-testing",
+      "description": "Test local and staging web applications with Playwright and reproducible browser evidence.",
+      "path": "skills/anthropic-webapp-testing/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/anthropics/skills",
+        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "license": "Apache-2.0",
+        "blob": "4726215301db64a0cc4d41fc3219c61f37a30f4a",
+        "path": "skills/webapp-testing/SKILL.md"
+      }
+    },
+    {
+      "name": "anthropic-frontend-design",
+      "description": "Design original, intentional interfaces with coherent typography, layout and visual hierarchy.",
+      "path": "skills/anthropic-frontend-design/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/anthropics/skills",
+        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "license": "Apache-2.0",
+        "blob": "a5333457c414d20d625f307df945842c0952ecc3",
+        "path": "skills/frontend-design/SKILL.md"
+      }
+    },
+    {
+      "name": "tob-agentic-actions-auditor",
+      "description": "Audit authorized AI-enabled CI workflows for untrusted inputs and excessive permissions.",
+      "path": "skills/tob-agentic-actions-auditor/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/trailofbits/skills",
+        "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "license": "CC-BY-SA-4.0",
+        "blob": "efdeacdf470d5bd1d714ca231d6276f086214971",
+        "path": "plugins/agentic-actions-auditor/skills/agentic-actions-auditor/SKILL.md",
+        "additional_sources": []
+      }
+    },
+    {
+      "name": "tob-audit-context-building",
+      "description": "Map authorized codebase architecture and trust boundaries before security review.",
+      "path": "skills/tob-audit-context-building/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/trailofbits/skills",
+        "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "license": "CC-BY-SA-4.0",
+        "blob": "5f25f70751c688685e22f40ddae125d9411d2b77",
+        "path": "plugins/audit-context-building/skills/audit-context-building/SKILL.md",
+        "additional_sources": []
+      }
+    },
+    {
+      "name": "tob-differential-review",
+      "description": "Review code changes for security regressions and affected call paths.",
+      "path": "skills/tob-differential-review/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/trailofbits/skills",
+        "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "license": "CC-BY-SA-4.0",
+        "blob": "536e9258092876017b098f1712a92e7d06bb1480",
+        "path": "plugins/differential-review/skills/differential-review/SKILL.md",
+        "additional_sources": []
+      }
+    },
+    {
+      "name": "tob-supply-chain-risk-auditor",
+      "description": "Assess dependency and lockfile risks using version-specific advisory evidence.",
+      "path": "skills/tob-supply-chain-risk-auditor/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/trailofbits/skills",
+        "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "license": "CC-BY-SA-4.0",
+        "blob": "83affaaf2841182c5eb610338256f7f540b270aa",
+        "path": "plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor/SKILL.md",
+        "additional_sources": []
+      }
+    },
+    {
+      "name": "tob-sharp-edges",
+      "description": "Review application interfaces and configurations for unsafe defaults and misuse risks.",
+      "path": "skills/tob-sharp-edges/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/trailofbits/skills",
+        "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "license": "CC-BY-SA-4.0",
+        "blob": "44ea7876d7e5f3b5599c64684eb1a02c1500cb7a",
+        "path": "plugins/sharp-edges/skills/sharp-edges/SKILL.md",
+        "additional_sources": []
+      }
+    },
+    {
+      "name": "tob-property-based-testing",
+      "description": "Design property-based tests for invariants across representative input domains.",
+      "path": "skills/tob-property-based-testing/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/trailofbits/skills",
+        "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "license": "CC-BY-SA-4.0",
+        "blob": "1cc39d8d8cba5955bf9c8d7c9a2aef348722a55e",
+        "path": "plugins/property-based-testing/skills/property-based-testing/SKILL.md",
+        "additional_sources": []
+      }
+    },
+    {
+      "name": "tob-mutation-testing",
+      "description": "Evaluate test strength through controlled mutation testing in isolated code.",
+      "path": "skills/tob-mutation-testing/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/trailofbits/skills",
+        "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "license": "CC-BY-SA-4.0",
+        "blob": "f4e993352968b9b188feb991e7e38a81372d2be3",
+        "path": "plugins/mutation-testing/skills/mutation-testing/SKILL.md",
+        "additional_sources": []
+      }
+    },
+    {
+      "name": "tob-spec-to-code-compliance",
+      "description": "Compare implementation behavior against explicit documented requirements.",
+      "path": "skills/tob-spec-to-code-compliance/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/trailofbits/skills",
+        "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "license": "CC-BY-SA-4.0",
+        "blob": "b10d8a081c39dd8f89bdc0559da3074f367ec869",
+        "path": "plugins/spec-to-code-compliance/skills/spec-to-code-compliance/SKILL.md",
+        "additional_sources": []
+      }
+    },
+    {
+      "name": "tob-post-patch-validation",
+      "description": "Validate defensive security fixes with baseline-versus-patched regression evidence.",
+      "path": "skills/tob-post-patch-validation/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/trailofbits/skills",
+        "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "license": "CC-BY-SA-4.0",
+        "blob": "fff1346bc3b8a58caf26e2ad2c9569d4a9f55acd",
+        "path": "plugins/post-patch-validation/skills/post-patch-validation/SKILL.md",
+        "additional_sources": []
+      }
+    },
+    {
+      "name": "tob-modern-python",
+      "description": "Configure maintainable Python projects with pinned dependencies and reproducible tests.",
+      "path": "skills/tob-modern-python/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/trailofbits/skills",
+        "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "license": "CC-BY-SA-4.0",
+        "blob": "cf5e416095b166547d383e96515377695827defd",
+        "path": "plugins/modern-python/skills/modern-python/SKILL.md",
+        "additional_sources": []
+      }
+    },
+    {
+      "name": "tob-static-analysis",
+      "description": "Run authorized static security analysis and reconcile scanner findings.",
+      "path": "skills/tob-static-analysis/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/trailofbits/skills",
+        "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "license": "CC-BY-SA-4.0",
+        "blob": "a0ddf79af047e843605121e8d5db17e65a42da01",
+        "path": "plugins/static-analysis/skills/semgrep/SKILL.md",
+        "additional_sources": [
+          "plugins/static-analysis/skills/codeql/SKILL.md",
+          "plugins/static-analysis/skills/sarif-parsing/SKILL.md"
+        ]
+      }
+    },
+    {
+      "name": "tob-devcontainer-setup",
+      "description": "Configure isolated reproducible development containers with safe credential and filesystem boundaries.",
+      "path": "skills/tob-devcontainer-setup/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/trailofbits/skills",
+        "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "license": "CC-BY-SA-4.0",
+        "blob": "7e00563a8557433e768ae46427e768f54d3702eb",
+        "path": "plugins/devcontainer-setup/skills/devcontainer-setup/SKILL.md",
+        "additional_sources": []
+      }
+    },
+    {
+      "name": "tob-open-sourcing",
+      "description": "Assess repositories for safe public release, licensing and documentation readiness.",
+      "path": "skills/tob-open-sourcing/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/trailofbits/skills",
+        "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "license": "CC-BY-SA-4.0",
+        "blob": "39a73ebe36f5521f6d9057a0be7a76279463dbba",
+        "path": "plugins/open-sourcing/skills/open-sourcing/SKILL.md",
+        "additional_sources": []
+      }
+    },
+    {
+      "name": "apify-actor-development",
+      "description": "Build and test Apify Actors with explicit input and output schemas.",
+      "path": "skills/apify-actor-development/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/apify/agent-skills",
+        "commit": "fe2cbcc3338e0546fb03c7057799f29cae6a78ef",
+        "license": "Apache-2.0 (README declaration)",
+        "blob": "bcaca2b517689ebf25a77ed66489cd640f6883c9",
+        "path": "skills/apify-actor-development/SKILL.md"
+      }
+    },
+    {
+      "name": "apify-actor-runtime",
+      "description": "Evaluate Apify Actors using a local container runtime before cloud deployment.",
+      "path": "skills/apify-actor-runtime/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/apify/agent-skills",
+        "commit": "fe2cbcc3338e0546fb03c7057799f29cae6a78ef",
+        "license": "Apache-2.0 (README declaration)",
+        "blob": "c5127feb702f25f79375ff16561967b9b6476900",
+        "path": "skills/apify-actor-runtime/SKILL.md"
+      }
+    },
+    {
+      "name": "apify-actorization",
+      "description": "Wrap authorized existing programs as reusable Apify Actors without breaking their original behavior.",
+      "path": "skills/apify-actorization/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/apify/agent-skills",
+        "commit": "fe2cbcc3338e0546fb03c7057799f29cae6a78ef",
+        "license": "Apache-2.0 (README declaration)",
+        "blob": "d941bf321427de4b407a01bc5bfb22048718b9d4",
+        "path": "skills/apify-actorization/SKILL.md"
+      }
+    },
+    {
+      "name": "apify-fix-git-connection",
+      "description": "Diagnose Apify Git-sourced Actor builds and webhook integration failures.",
+      "path": "skills/apify-fix-git-connection/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/apify/agent-skills",
+        "commit": "fe2cbcc3338e0546fb03c7057799f29cae6a78ef",
+        "license": "Apache-2.0 (README declaration)",
+        "blob": "ac3321340251ba6983fbab392fd893bbc23ba7f0",
+        "path": "skills/apify-fix-git-connection/SKILL.md"
+      }
+    },
+    {
+      "name": "apify-integration-development",
+      "description": "Integrate Apify Actors and datasets into applications using supported APIs and controlled run lifecycle.",
+      "path": "skills/apify-integration-development/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/apify/agent-skills",
+        "commit": "fe2cbcc3338e0546fb03c7057799f29cae6a78ef",
+        "license": "Apache-2.0 (README declaration)",
+        "blob": "a54be28091bb89c20070a087c53cffdf4834975e",
+        "path": "skills/apify-integration-development/SKILL.md"
+      }
+    },
+    {
+      "name": "apify-ultimate-scraper",
+      "description": "Select and execute authorized Apify data-collection Actors with bounded costs and source validation.",
+      "path": "skills/apify-ultimate-scraper/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/apify/agent-skills",
+        "commit": "fe2cbcc3338e0546fb03c7057799f29cae6a78ef",
+        "license": "Apache-2.0 (README declaration)",
+        "blob": "674f106146ef651ff7b44f0bcdee4fb3d8e23925",
+        "path": "skills/apify-ultimate-scraper/SKILL.md"
+      }
+    },
+    {
+      "name": "remotion-reference-workflow",
+      "description": "Route authorized programmatic video projects to official Remotion documentation and evaluate licensing before use.",
+      "path": "skills/remotion-reference-workflow/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/remotion-dev/skills",
+        "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+        "license": "Unverified skill redistribution rights; reference only",
+        "mode": "reference-only"
+      }
     }
   ]
 }
