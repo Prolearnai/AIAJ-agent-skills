@@ -109,6 +109,18 @@
         "license": "MIT",
         "upstream_skill_version": "63"
       }
+    },
+    {
+      "name": "hyperframes",
+      "description": "Create editable HTML-to-video compositions, motion graphics, captions and branded social videos with HyperFrames.",
+      "path": "skills/hyperframes/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/heygen-com/hyperframes",
+        "commit": "426cdc0d006ffb7f601c8917eeb7b180ec9e3f90",
+        "license": "Apache-2.0"
+      }
     }
   ]
 }
