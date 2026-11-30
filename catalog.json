@@ -96,6 +96,19 @@
         "license": "MIT",
         "readme_blob": "bd6d1f03cbc3ca50dc10b0795fbd4ab57288f211"
       }
+    },
+    {
+      "name": "reverse-engineer-anything",
+      "description": "Use REA for authorized software artifact inspection, interoperability research, release diagnostics and evidence-based feature reconstruction.",
+      "path": "skills/reverse-engineer-anything/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/morluto/rea",
+        "commit": "09a6374afefa7cde2cbb8609a89661de4114977e",
+        "license": "MIT",
+        "upstream_skill_version": "63"
+      }
     }
   ]
 }
