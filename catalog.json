@@ -84,6 +84,18 @@
       "path": "skills/multi-agent-orchestration/SKILL.md",
       "status": "candidate",
       "version": "0.1.0"
+    },
+    {
+      "name": "freellmapi",
+      "description": "Configure, evaluate and troubleshoot FreeLLMAPI inference routing and free-tier model access.",
+      "path": "skills/freellmapi/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/tashfeenahmed/freellmapi",
+        "license": "MIT",
+        "readme_blob": "bd6d1f03cbc3ca50dc10b0795fbd4ab57288f211"
+      }
     }
   ]
 }
