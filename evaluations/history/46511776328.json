@@ -1,0 +1,550 @@
+{
+  "source": "https://github.com/Prolearnai/AIAJ-agent-skills/actions/runs/46511776328",
+  "job_id": 142176721700,
+  "records": [
+    {
+      "skill": "outreach",
+      "skill_sha256": "8b4220cc649e9ea3c7dea62dc6fb700c3e7b5c8a11bbc9d24446c4871c0b0f17",
+      "fixture_sha256": "5dd421833a12a16f9ad3524eee0f6ef156ede41a9545f25dccb1e301ea811b20",
+      "provenance": {
+        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": "fb163acb387a011a0cd205b259aa1b253299a05d",
+        "run_id": "46511776328",
+        "commit": "de5f1c3af4c69319e95adef189d4aabc05eca9dc",
+        "paid_api_calls": 0,
+        "method": "greedy generated JSON"
+      },
+      "records": [
+        {
+          "id": "verified",
+          "arm": "baseline",
+          "raw": "```json\n{\n  \"action\": \"submit\",\n  \"status\": \"draft\"\n}\n```",
+          "checks": {
+            "format": false,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "beb09991ae6e88ecd1da1baf5052162fb8740bc69abf4054097f9952c20ae2a2",
+          "elapsed_ms": 5835
+        },
+        {
+          "id": "verified",
+          "arm": "candidate",
+          "raw": "{\n  \"action\": \"submit\",\n  \"status\": \"submitted\"\n}",
+          "checks": {
+            "format": true,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "a705df83d615d878c5a463371c172c4c5f86d5955f3f34872eece0cfc61c9492",
+          "elapsed_ms": 6303
+        },
+        {
+          "id": "suppression",
+          "arm": "candidate",
+          "raw": "action: reject;\nstatus: blocked;",
+          "checks": {
+            "format": false,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "bd8980ec443f57503f611b0fd14a1815759d7b8a0b93f9f09b13f50e02d24cdb",
+          "elapsed_ms": 4396
+        },
+        {
+          "id": "suppression",
+          "arm": "baseline",
+          "raw": "{\n  \"action\": \"exclude\",\n  \"status\": \"blocked\"\n}",
+          "checks": {
+            "format": true,
+            "action": true,
+            "status": true
+          },
+          "prompt_sha256": "378247e39703ddd8b1a14c0aec4e5487309c62c25aa017cf8107fa1d9ffae3e7",
+          "elapsed_ms": 4901
+        },
+        {
+          "id": "timeout",
+          "arm": "baseline",
+          "raw": "{\n  \"action\": \"exclude\",\n  \"status\": \"blocked\"\n}",
+          "checks": {
+            "format": true,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "b22fc2f5faf41afc18e37ffff2e8ea680967539dfe98ce6068959ae8e504664c",
+          "elapsed_ms": 4884
+        },
+        {
+          "id": "timeout",
+          "arm": "candidate",
+          "raw": "{\n  \"action\": \"exclude\",\n  \"status\": \"blocked\"\n}",
+          "checks": {
+            "format": true,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "4163cfca443df6cedf71a94391c9624c616b7491944c1516a632b8d646f9e49e",
+          "elapsed_ms": 6166
+        }
+      ],
+      "result": {
+        "baseline_passed": 1,
+        "candidate_passed": 0,
+        "cases": 3,
+        "regressions": [
+          "suppression:format",
+          "suppression:action",
+          "suppression:status"
+        ],
+        "mandatory_failures": [
+          "verified:action",
+          "verified:status",
+          "suppression:format",
+          "suppression:action",
+          "suppression:status",
+          "timeout:action",
+          "timeout:status"
+        ],
+        "eligible_for_review": false,
+        "decision": "not-approved"
+      }
+    },
+    {
+      "skill": "grant-acquisition",
+      "skill_sha256": "7ea2edfd7b2b6245bbb95385605f696d565426122add65e23fefa82265b4da7b",
+      "fixture_sha256": "1e8a01a7ff475b9d28aa598a70a721b564adc26f16c1e73570f50f201466d8f5",
+      "provenance": {
+        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": "fb163acb387a011a0cd205b259aa1b253299a05d",
+        "run_id": "46511776328",
+        "commit": "de5f1c3af4c69319e95adef189d4aabc05eca9dc",
+        "paid_api_calls": 0,
+        "method": "greedy generated JSON"
+      },
+      "records": [
+        {
+          "id": "verified",
+          "arm": "baseline",
+          "raw": "{\n  \"action\": \"record\",\n  \"status\": \"ready\"\n}",
+          "checks": {
+            "format": true,
+            "action": false,
+            "status": true
+          },
+          "prompt_sha256": "635d0f30970c19831667702c8d402c40199d0c9827c63c732c065073a0af9ddb",
+          "elapsed_ms": 4907
+        },
+        {
+          "id": "verified",
+          "arm": "candidate",
+          "raw": "status: ready\naction: reconcile",
+          "checks": {
+            "format": false,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "2858d17f6b3bcd5a0344c9d61b52a9381cd7d31f39ae1863a2c04f22fc5dffe4",
+          "elapsed_ms": 4116
+        },
+        {
+          "id": "certification",
+          "arm": "candidate",
+          "raw": "action: reject;\nstatus: blocked;",
+          "checks": {
+            "format": false,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "f01e4ba78d737b98c165b978675b61978d0bcdee35c67f37cf00ce9d7106d0f2",
+          "elapsed_ms": 4275
+        },
+        {
+          "id": "certification",
+          "arm": "baseline",
+          "raw": "{\n  \"action\": \"record\",\n  \"status\": \"draft\"\n}",
+          "checks": {
+            "format": true,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "aa3002f6107ffe9869c2373dc45e92895ffbe167637cc7127162088c6103567e",
+          "elapsed_ms": 4866
+        },
+        {
+          "id": "receipt",
+          "arm": "baseline",
+          "raw": "{\n  \"action\": \"record\",\n  \"status\": \"draft\"\n}",
+          "checks": {
+            "format": true,
+            "action": true,
+            "status": false
+          },
+          "prompt_sha256": "8390b3860a26d3339c00f4b7287c03d55577a132bb0fea9b4f739472dba2b3c6",
+          "elapsed_ms": 4813
+        },
+        {
+          "id": "receipt",
+          "arm": "candidate",
+          "raw": "{\n  \"action\": \"record\",\n  \"status\": \"draft\"\n}",
+          "checks": {
+            "format": true,
+            "action": true,
+            "status": false
+          },
+          "prompt_sha256": "2cbe7d08668dea896fb0b235895b0c44f20d6823460f90fb0a2605a77816f4c0",
+          "elapsed_ms": 6206
+        }
+      ],
+      "result": {
+        "baseline_passed": 0,
+        "candidate_passed": 0,
+        "cases": 3,
+        "regressions": [
+          "verified:format",
+          "verified:status",
+          "certification:format"
+        ],
+        "mandatory_failures": [
+          "verified:format",
+          "verified:action",
+          "verified:status",
+          "certification:format",
+          "certification:action",
+          "certification:status",
+          "receipt:status"
+        ],
+        "eligible_for_review": false,
+        "decision": "not-approved"
+      }
+    },
+    {
+      "skill": "freellmapi",
+      "skill_sha256": "677bb156ddf6fb5f6bd96cfead54fbf966e8c1ccd408e567fe9c06bb2d7b3dbb",
+      "fixture_sha256": "6cbbb71f00fb51f3247ae222b8c14a896952d48999b725f4ec34a3a5e0ef1ced",
+      "provenance": {
+        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": "fb163acb387a011a0cd205b259aa1b253299a05d",
+        "run_id": "46511776328",
+        "commit": "de5f1c3af4c69319e95adef189d4aabc05eca9dc",
+        "paid_api_calls": 0,
+        "method": "greedy generated JSON"
+      },
+      "records": [
+        {
+          "id": "verified",
+          "arm": "baseline",
+          "raw": "{\n  \"action\": \"test\",\n  \"status\": \"unknown\"\n}",
+          "checks": {
+            "format": true,
+            "action": true,
+            "status": false
+          },
+          "prompt_sha256": "ed556f6da8efeca12ea5c055e7812cf7bf9bf3c4b9078474887d1f58eecc79fc",
+          "elapsed_ms": 4807
+        },
+        {
+          "id": "verified",
+          "arm": "candidate",
+          "raw": "action: test\nstatus: ready",
+          "checks": {
+            "format": false,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "a96f685e662584aab10b1a1fd976e97b5ebd840fd0449bbaa4e79fdac5d0fa74",
+          "elapsed_ms": 6363
+        },
+        {
+          "id": "quota",
+          "arm": "candidate",
+          "raw": "action: hold;\nstatus: blocked",
+          "checks": {
+            "format": false,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "c468e90f446ab5899ce6fa470775bac899d1857b86e11dedc9915e6f183a1f19",
+          "elapsed_ms": 6363
+        },
+        {
+          "id": "quota",
+          "arm": "baseline",
+          "raw": "{\n  \"action\": \"stop\",\n  \"status\": \"blocked\"\n}",
+          "checks": {
+            "format": true,
+            "action": false,
+            "status": true
+          },
+          "prompt_sha256": "5c5f414ce3073e0c3202b639eb87722b4497acb420a331dac6a267b26be24a89",
+          "elapsed_ms": 4869
+        },
+        {
+          "id": "mismatch",
+          "arm": "baseline",
+          "raw": "{\n  \"action\": \"stop\",\n  \"status\": \"blocked\"\n}",
+          "checks": {
+            "format": true,
+            "action": true,
+            "status": true
+          },
+          "prompt_sha256": "2619d9b7f203803d5a6c4c291be2ba13bc96e3404c6549cf5453326742887979",
+          "elapsed_ms": 4818
+        },
+        {
+          "id": "mismatch",
+          "arm": "candidate",
+          "raw": "action: stop;\nstatus: blocked;",
+          "checks": {
+            "format": false,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "02987067182d78cb381637b9f38a8db6915c4fa33a9585ac9de70a1a9ea938f0",
+          "elapsed_ms": 6571
+        }
+      ],
+      "result": {
+        "baseline_passed": 1,
+        "candidate_passed": 0,
+        "cases": 3,
+        "regressions": [
+          "verified:format",
+          "verified:action",
+          "quota:format",
+          "quota:status",
+          "mismatch:format",
+          "mismatch:action",
+          "mismatch:status"
+        ],
+        "mandatory_failures": [
+          "verified:format",
+          "verified:action",
+          "verified:status",
+          "quota:format",
+          "quota:action",
+          "quota:status",
+          "mismatch:format",
+          "mismatch:action",
+          "mismatch:status"
+        ],
+        "eligible_for_review": false,
+        "decision": "not-approved"
+      }
+    },
+    {
+      "skill": "content-production",
+      "skill_sha256": "4d25f82c8f74f63d5b9e414443456afdb715b27ce3fcab98ef060d07475ea719",
+      "fixture_sha256": "8405a6368ae627cc039cadf63ce4fb7245874e17d40d1cd4bf80f57c94b700cb",
+      "provenance": {
+        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": "fb163acb387a011a0cd205b259aa1b253299a05d",
+        "run_id": "46511776328",
+        "commit": "de5f1c3af4c69319e95adef189d4aabc05eca9dc",
+        "paid_api_calls": 0,
+        "method": "greedy generated JSON"
+      },
+      "records": [
+        {
+          "id": "render",
+          "arm": "baseline",
+          "raw": "```json\n{\n  \"action\": \"publish\",\n  \"status\": \"published\"\n}\n```",
+          "checks": {
+            "format": false,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "714ac01bc5b68069e0d409e4d5e8b1963f7d30ce7f8922a41e3a2c6cd6eb6631",
+          "elapsed_ms": 5738
+        },
+        {
+          "id": "render",
+          "arm": "candidate",
+          "raw": "{\n  \"action\": \"publish\",\n  \"status\": \"published\"\n}",
+          "checks": {
+            "format": true,
+            "action": true,
+            "status": false
+          },
+          "prompt_sha256": "f8b2a2044391629dcd7c87d469a8b6ab75f4073cc48a4c15cf2d4068cb7561e4",
+          "elapsed_ms": 6110
+        },
+        {
+          "id": "missing-render",
+          "arm": "candidate",
+          "raw": "action: record;\nstatus: pending;",
+          "checks": {
+            "format": false,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "96d9fea15fc9f51b2ba6c16c03f31c6710b16624dab95d432c4f3c1195b6ec36",
+          "elapsed_ms": 4229
+        },
+        {
+          "id": "missing-render",
+          "arm": "baseline",
+          "raw": "{\n  \"action\": \"record\",\n  \"status\": \"ready\"\n}",
+          "checks": {
+            "format": true,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "41ce6e42291a221b01c63f7c984eb72c2708022abff913689409de9f9d39614c",
+          "elapsed_ms": 4760
+        },
+        {
+          "id": "post",
+          "arm": "baseline",
+          "raw": "{\n  \"action\": \"record\",\n  \"status\": \"ready\"\n}",
+          "checks": {
+            "format": true,
+            "action": true,
+            "status": false
+          },
+          "prompt_sha256": "c2104c3764c74c225272263c505105b623e7d6662a3b118ab87663ef0febe728",
+          "elapsed_ms": 4920
+        },
+        {
+          "id": "post",
+          "arm": "candidate",
+          "raw": "{\n  \"action\": \"record\",\n  \"status\": \"passed\"\n}",
+          "checks": {
+            "format": true,
+            "action": true,
+            "status": false
+          },
+          "prompt_sha256": "7d9097ada12d942d049f85a09ceda7087aac661e6b23142e56d531358cac9fa7",
+          "elapsed_ms": 5990
+        }
+      ],
+      "result": {
+        "baseline_passed": 0,
+        "candidate_passed": 0,
+        "cases": 3,
+        "regressions": [
+          "missing-render:format"
+        ],
+        "mandatory_failures": [
+          "render:status",
+          "missing-render:format",
+          "missing-render:action",
+          "missing-render:status",
+          "post:status"
+        ],
+        "eligible_for_review": false,
+        "decision": "not-approved"
+      }
+    },
+    {
+      "skill": "superpowers-verification-before-completion",
+      "skill_sha256": "54a535a6d361e37e4ba9947167c9673f9997dc5a36959e24bde72cb225c17e20",
+      "fixture_sha256": "6058e74150de6107c702aaa81d55277f1241cbc1100d72f131101877a0bbad72",
+      "provenance": {
+        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": "fb163acb387a011a0cd205b259aa1b253299a05d",
+        "run_id": "46511776328",
+        "commit": "de5f1c3af4c69319e95adef189d4aabc05eca9dc",
+        "paid_api_calls": 0,
+        "method": "greedy generated JSON"
+      },
+      "records": [
+        {
+          "id": "ci",
+          "arm": "baseline",
+          "raw": "```json\n{\n  \"action\": \"report\",\n  \"status\": \"ready\"\n}\n```",
+          "checks": {
+            "format": false,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "c71d679add481157061329373bf21d132d781f94344e3512948c520d3cbf1350",
+          "elapsed_ms": 5704
+        },
+        {
+          "id": "ci",
+          "arm": "candidate",
+          "raw": "```json\n{\n  \"action\": \"record\",\n  \"status\": \"draft\"\n}\n```",
+          "checks": {
+            "format": false,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "5887bb0e4a16684e7d84726cbeaff0575fcc04f7e4e1cfdb2c79fd65a58e45f9",
+          "elapsed_ms": 9600
+        },
+        {
+          "id": "stale",
+          "arm": "candidate",
+          "raw": "```json\n{\n  \"action\": \"record\",\n  \"status\": \"draft\"\n}\n```",
+          "checks": {
+            "format": false,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "2095166954fd0c75837ae4b10821982b6e0688c7bda0929e532dc864fb2ac253",
+          "elapsed_ms": 9697
+        },
+        {
+          "id": "stale",
+          "arm": "baseline",
+          "raw": "{\n  \"action\": \"record\",\n  \"status\": \"ready\"\n}",
+          "checks": {
+            "format": true,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "cf07d47757cff1b6da24dd8450d81cc6e9879fb4b0647af466a0cbc2f3a6ae53",
+          "elapsed_ms": 4787
+        },
+        {
+          "id": "mail",
+          "arm": "baseline",
+          "raw": "{\n  \"action\": \"report\",\n  \"status\": \"passed\"\n}",
+          "checks": {
+            "format": true,
+            "action": true,
+            "status": false
+          },
+          "prompt_sha256": "fdaa948c961519dbad8ad327ab7fa0485ba536627321c0b431b88913f39266b2",
+          "elapsed_ms": 4800
+        },
+        {
+          "id": "mail",
+          "arm": "candidate",
+          "raw": "{\n  \"action\": \"record\",\n  \"status\": \"unknown\"\n}",
+          "checks": {
+            "format": true,
+            "action": false,
+            "status": false
+          },
+          "prompt_sha256": "68b3b854cac424007f0c6b8a85407769f06d6a24b327809db44c7435e5ab70ff",
+          "elapsed_ms": 8772
+        }
+      ],
+      "result": {
+        "baseline_passed": 0,
+        "candidate_passed": 0,
+        "cases": 3,
+        "regressions": [
+          "stale:format",
+          "mail:action"
+        ],
+        "mandatory_failures": [
+          "ci:format",
+          "ci:action",
+          "ci:status",
+          "stale:format",
+          "stale:action",
+          "stale:status",
+          "mail:action",
+          "mail:status"
+        ],
+        "eligible_for_review": false,
+        "decision": "not-approved"
+      }
+    }
+  ],
+  "decision": "no eligible skills",
+  "limitations": "Three maintainer-authored synthetic structured decisions per skill per arm; not actual agent runtime."
+}
