@@ -51,7 +51,7 @@ class EngineTests(unittest.TestCase):
             self.assertEqual(resolve("demo", root, True)["content"], "demo")
             item.update(status="approved", sha256=hashlib.sha256(b"demo").hexdigest(), evaluation="reviewed fixture")
             save()
-            self.assertEqual(resolve("demo", root)["status"], "approved")
+            with self.assertRaises(ValueError): resolve("demo", root)
             path.write_text("tampered")
             with self.assertRaises(ValueError): resolve("demo", root)
             with self.assertRaises(ValueError): resolve("../demo", root)
