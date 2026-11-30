@@ -121,6 +121,110 @@
         "commit": "426cdc0d006ffb7f601c8917eeb7b180ec9e3f90",
         "license": "Apache-2.0"
       }
+    },
+    {
+      "name": "gsap-core",
+      "description": "Create responsive GSAP tweens, easing, staggered entrances and accessible DOM or SVG animations.",
+      "path": "skills/gsap-core/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/greensock/gsap-skills",
+        "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+        "license": "MIT",
+        "blob": "98639432f4112b664aa5e53cf5d8ea1a4697eff9"
+      }
+    },
+    {
+      "name": "gsap-timeline",
+      "description": "Sequence GSAP animation beats with labels, nesting, timing and seekable playback.",
+      "path": "skills/gsap-timeline/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/greensock/gsap-skills",
+        "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+        "license": "MIT",
+        "blob": "1fed372b0e5276b2a207d80bc23f81180a0dff55"
+      }
+    },
+    {
+      "name": "gsap-scrolltrigger",
+      "description": "Build responsive scroll-driven web animations, pinning, scrubbing and cleanup with GSAP ScrollTrigger.",
+      "path": "skills/gsap-scrolltrigger/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/greensock/gsap-skills",
+        "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+        "license": "MIT",
+        "blob": "6d8c09f2136c108595c9e0db859c4a39460e99cf"
+      }
+    },
+    {
+      "name": "gsap-plugins",
+      "description": "Select and register GSAP plugins for typography, SVG motion, layout transitions and interactive effects.",
+      "path": "skills/gsap-plugins/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/greensock/gsap-skills",
+        "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+        "license": "MIT",
+        "blob": "bb5f7483038adf26a889c8b2b85e3ef2cf0141dc"
+      }
+    },
+    {
+      "name": "gsap-utils",
+      "description": "Map, clamp, normalize, interpolate and distribute animation values with GSAP utilities.",
+      "path": "skills/gsap-utils/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/greensock/gsap-skills",
+        "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+        "license": "MIT",
+        "blob": "367e405e027936ce6b5fb85ec996beb135715194"
+      }
+    },
+    {
+      "name": "gsap-react",
+      "description": "Implement scoped GSAP animations in React and Next.js with client lifecycle and cleanup.",
+      "path": "skills/gsap-react/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/greensock/gsap-skills",
+        "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+        "license": "MIT",
+        "blob": "e2e51805457943cd4982fe792b858c14fa2c3c8f"
+      }
+    },
+    {
+      "name": "gsap-performance",
+      "description": "Optimize GSAP animation performance and reduce browser layout and rendering overhead.",
+      "path": "skills/gsap-performance/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/greensock/gsap-skills",
+        "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+        "license": "MIT",
+        "blob": "05792acf5b0ea7fd30042cdc5e91282e8e047898"
+      }
+    },
+    {
+      "name": "gsap-frameworks",
+      "description": "Integrate GSAP into Vue, Nuxt, Svelte and other component frameworks with scoped lifecycle management.",
+      "path": "skills/gsap-frameworks/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/greensock/gsap-skills",
+        "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+        "license": "MIT",
+        "blob": "3c2df8611b61d0c97abb8d32ed922ce8207424e5"
+      }
     }
   ]
 }
