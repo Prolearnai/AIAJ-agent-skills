@@ -225,6 +225,18 @@
         "license": "MIT",
         "blob": "3c2df8611b61d0c97abb8d32ed922ce8207424e5"
       }
+    },
+    {
+      "name": "vox-director",
+      "description": "Direct editorial paper-collage explainer videos and advertisements using structured narrative beats, layered artwork, motion, narration and captions.",
+      "path": "skills/vox-director/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/Alisa0808/vox-director",
+        "commit": "6a85a7c341610442a6a5b1885e6e0217ab82a11f",
+        "license": "MIT"
+      }
     }
   ]
 }
