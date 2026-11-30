@@ -237,6 +237,32 @@
         "commit": "6a85a7c341610442a6a5b1885e6e0217ab82a11f",
         "license": "MIT"
       }
+    },
+    {
+      "name": "cindy-agent-workspace",
+      "description": "Configure and evaluate Cindy as a multi-device agent workspace with local execution, reusable skills, model providers, MCP and coordinated agent teams.",
+      "path": "skills/cindy-agent-workspace/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/makecindy/cindy",
+        "commit": "520812799a395d72acd84e724a807fa98905e38c",
+        "license": "Apache-2.0",
+        "path": "README.md"
+      }
+    },
+    {
+      "name": "cindy-plugin-creator",
+      "description": "Design, develop, test and package Cindy plugins using the verified host version, declared capabilities and approved Forge workflow.",
+      "path": "skills/cindy-plugin-creator/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/makecindy/cindy",
+        "commit": "520812799a395d72acd84e724a807fa98905e38c",
+        "license": "Apache-2.0",
+        "path": "apps/desktop/resources/system-skills/cindy-plugin-creator/SKILL.md"
+      }
     }
   ]
 }
