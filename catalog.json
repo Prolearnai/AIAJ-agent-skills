@@ -263,6 +263,118 @@
         "license": "Apache-2.0",
         "path": "apps/desktop/resources/system-skills/cindy-plugin-creator/SKILL.md"
       }
+    },
+    {
+      "name": "chengfeng-cut",
+      "description": "Create a non-destructive speech editing ledger from word-timed transcripts, correcting transcription and proposing removal of verbal mistakes.",
+      "path": "skills/chengfeng-cut/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/Agentchengfeng/chengfeng-videocut-skills",
+        "commit": "a33b43e08c34fa8beeb5e78498e852f4e80975a5",
+        "license": "Apache-2.0",
+        "blob": "bb47a0132d618cd36f23793744041098a84a082e",
+        "path": "plugins/chengfeng-videocut/skills/chengfeng-cut/SKILL.md"
+      }
+    },
+    {
+      "name": "chengfeng-subtitle",
+      "description": "Derive accurate captions from original word timestamps and the retained edit decision list without unnecessary retranscription.",
+      "path": "skills/chengfeng-subtitle/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/Agentchengfeng/chengfeng-videocut-skills",
+        "commit": "a33b43e08c34fa8beeb5e78498e852f4e80975a5",
+        "license": "Apache-2.0",
+        "blob": "8ecd698e06a6516ef4cafa88568d3ec216cb8d30",
+        "path": "plugins/chengfeng-videocut/skills/chengfeng-subtitle/SKILL.md"
+      }
+    },
+    {
+      "name": "chengfeng-visual",
+      "description": "Add cue-anchored visual overlays, annotations and educational animations without obscuring source evidence.",
+      "path": "skills/chengfeng-visual/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/Agentchengfeng/chengfeng-videocut-skills",
+        "commit": "a33b43e08c34fa8beeb5e78498e852f4e80975a5",
+        "license": "Apache-2.0",
+        "blob": "281dab113b3fc67a2b6948db774e8a48286dc377",
+        "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/SKILL.md"
+      }
+    },
+    {
+      "name": "chengfeng-export",
+      "description": "Render and independently verify a finished video from an approved edit ledger, captions and visual layers.",
+      "path": "skills/chengfeng-export/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/Agentchengfeng/chengfeng-videocut-skills",
+        "commit": "a33b43e08c34fa8beeb5e78498e852f4e80975a5",
+        "license": "Apache-2.0",
+        "blob": "1875d3184306f320d6857d096c2980c8e660085f",
+        "path": "plugins/chengfeng-videocut/skills/chengfeng-export/SKILL.md"
+      }
+    },
+    {
+      "name": "chengfeng-videocut-workbench",
+      "description": "Apply explicitly requested non-destructive timeline edits using verified workbench capabilities and revision readback.",
+      "path": "skills/chengfeng-videocut-workbench/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/Agentchengfeng/chengfeng-videocut-skills",
+        "commit": "a33b43e08c34fa8beeb5e78498e852f4e80975a5",
+        "license": "Apache-2.0",
+        "blob": "ed59fd6ff2b16005740e26e260bfba347905f836",
+        "path": "plugins/chengfeng-videocut/skills/chengfeng-videocut-workbench/SKILL.md"
+      }
+    },
+    {
+      "name": "chengfeng-check-updates",
+      "description": "Check native video editing plugin and Runtime identity, compatibility, service readiness and safe update boundaries.",
+      "path": "skills/chengfeng-check-updates/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/Agentchengfeng/chengfeng-videocut-skills",
+        "commit": "a33b43e08c34fa8beeb5e78498e852f4e80975a5",
+        "license": "Apache-2.0",
+        "blob": "c9f0964f3b8ea246a5d68f4d73868bf904571acb",
+        "path": "plugins/chengfeng-videocut/skills/chengfeng-check-updates/SKILL.md"
+      }
+    },
+    {
+      "name": "chengfeng-report-bug",
+      "description": "Prepare reproducible, redacted video editing bug reports and submit only authorized public reports.",
+      "path": "skills/chengfeng-report-bug/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/Agentchengfeng/chengfeng-videocut-skills",
+        "commit": "a33b43e08c34fa8beeb5e78498e852f4e80975a5",
+        "license": "Apache-2.0",
+        "blob": "97bd0b1020d2267fd9af5c905ac4f7900bf60cdf",
+        "path": "plugins/chengfeng-videocut/skills/chengfeng-report-bug/SKILL.md"
+      }
+    },
+    {
+      "name": "ian-xiaohei-svg-motion",
+      "description": "Create original editable SVG motion illustrations using semantic layers, physical metaphors and GSAP timelines.",
+      "path": "skills/ian-xiaohei-svg-motion/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/Agentchengfeng/chengfeng-videocut-skills",
+        "commit": "a33b43e08c34fa8beeb5e78498e852f4e80975a5",
+        "license": "Apache-2.0",
+        "blob": "5e90df5dbddcec37090569328ee6339bf55467aa",
+        "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/SKILL.md"
+      }
     }
   ]
 }
