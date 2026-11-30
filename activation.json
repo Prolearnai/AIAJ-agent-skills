@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "outreach": [
+      "outreach",
+      "firecrawl-business-contacts",
+      "firecrawl-lead-gen",
+      "firecrawl-lead-research",
+      "supabase-postgres-best-practices",
+      "superpowers-verification-before-completion"
+    ],
+    "grants": [
+      "grant-acquisition",
+      "research-verification",
+      "firecrawl-search",
+      "firecrawl-scrape",
+      "browser-automation",
+      "cindy-agent-workspace"
+    ],
+    "gateway": [
+      "software-engineering",
+      "freellmapi",
+      "anthropic-mcp-builder",
+      "supabase",
+      "superpowers-test-driven-development"
+    ],
+    "forex": [
+      "software-engineering",
+      "supabase-postgres-best-practices",
+      "tob-property-based-testing",
+      "superpowers-verification-before-completion"
+    ],
+    "media": [
+      "content-production",
+      "hyperframes",
+      "gsap-timeline",
+      "vox-director",
+      "chengfeng-export",
+      "firecrawl-research-index"
+    ],
+    "seo": [
+      "seo-aeo-geo",
+      "firecrawl-seo-audit",
+      "vercel-web-design-guidelines"
+    ],
+    "jobs": [
+      "firecrawl-job-postings",
+      "research-verification",
+      "browser-automation",
+      "anthropic-docx"
+    ],
+    "engineering": [
+      "software-engineering",
+      "superpowers-systematic-debugging",
+      "superpowers-test-driven-development",
+      "superpowers-verification-before-completion",
+      "tob-differential-review"
+    ],
+    "security": [
+      "tob-audit-context-building",
+      "tob-static-analysis",
+      "tob-supply-chain-risk-auditor",
+      "tob-post-patch-validation"
+    ],
+    "documents": [
+      "anthropic-docx",
+      "anthropic-pdf",
+      "anthropic-pptx",
+      "anthropic-xlsx"
+    ],
+    "research": [
+      "research-verification",
+      "firecrawl-deep-research",
+      "firecrawl-search",
+      "firecrawl-scrape"
+    ],
+    "deployment": [
+      "vercel-deployment",
+      "vercel-optimize",
+      "superpowers-verification-before-completion"
+    ]
+  },
+  "triggers": {
+    "outreach": [
+      "outreach",
+      "prospect",
+      "smtp",
+      "email deliverability",
+      "lead generation"
+    ],
+    "grants": [
+      "grant",
+      "grants",
+      "grant application"
+    ],
+    "gateway": [
+      "gateway",
+      "model routing",
+      "freellmapi",
+      "mcp server"
+    ],
+    "forex": [
+      "fxosiris",
+      "forex",
+      "backtest",
+      "trading"
+    ],
+    "media": [
+      "video",
+      "radio",
+      "podcast",
+      "captions",
+      "reel"
+    ],
+    "seo": [
+      "seo",
+      "aeo",
+      "geo optimization"
+    ],
+    "jobs": [
+      "job application",
+      "job posting",
+      "resume",
+      "jobs"
+    ],
+    "engineering": [
+      "bug",
+      "debug",
+      "test",
+      "code",
+      "software"
+    ],
+    "security": [
+      "security",
+      "vulnerability",
+      "audit dependencies",
+      "rls"
+    ],
+    "documents": [
+      "pdf",
+      "docx",
+      "xlsx",
+      "pptx",
+      "spreadsheet",
+      "presentation"
+    ],
+    "research": [
+      "research",
+      "market analysis",
+      "literature"
+    ],
+    "deployment": [
+      "vercel",
+      "deploy",
+      "deployment"
+    ]
+  },
+  "hosts": [
+    "chatgpt",
+    "claude-code",
+    "codex",
+    "cindy",
+    "paperclip",
+    "generic"
+  ]
+}

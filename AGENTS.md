@@ -24,3 +24,7 @@ For scoped evaluation, select `firecrawl` for core web work, `firecrawl-build` f
 ## Additional engineering, document and data candidates
 
 For scoped evaluation select Vercel candidates for deployment and web performance; Anthropic document candidates for artifact validation (use host-native artifact tools first), MCP builder for connector engineering, and Trail of Bits candidates for defensive security and testing only on authorized code. Apify candidates complement Firecrawl for actor development and bounded data collection. Remotion is reference-only pending redistribution rights and use-case licensing checks. Combine with Superpowers verification. Do not install hooks, run paid services, change production settings or enable new credentials without authorization. See docs/five-pack-integration.md.
+
+## Activation CLI
+
+Use scripts/activate.py with activation.json and docs/activation.md for approved-only task routing, evaluation and immutable sync. Candidate routing is explicit and evaluation-only. The previous resolver is not sufficient for production approval; structured review and exact evidence hashes are required by activate.py. No auto-promotion or native host installation.
