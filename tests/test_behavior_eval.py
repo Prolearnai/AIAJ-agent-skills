@@ -43,3 +43,18 @@ class BehaviorTests(unittest.TestCase):
         self.fixture["skill"]="other"
         with self.assertRaises(ValueError):
             evaluate(self.root,"outreach",self.fixture,lambda _: {},{})
+
+    def test_review_recomputes_and_rejects_tampering(self):
+        from scripts.behavior_review import verify
+        from scripts.behavior_eval import MODEL, REVISION
+        folder = self.root / "evaluations" / "fixtures"
+        folder.mkdir(parents=True)
+        (folder / "outreach.json").write_bytes(encoded(self.fixture))
+        provenance = {"backend":"local-cpu","model":MODEL,"revision":REVISION,"paid_api_calls":0,
+                      "run_id":"synthetic-test","commit":"fixture"}
+        report = evaluate(self.root,"outreach",self.fixture,lambda _:{"A":0,"B":2,"C":-1},provenance)
+        review = verify(self.root,"outreach",report,"fixture")
+        self.assertEqual(review["decision"],"not-approved")
+        report["records"][0]["choice"]="C"
+        with self.assertRaises(ValueError):
+            verify(self.root,"outreach",report,"fixture")

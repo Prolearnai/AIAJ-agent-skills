@@ -17,11 +17,16 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - run: python3 -m unittest discover -s tests -v
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - name: Verify project handoff readiness
+        run: python scripts/project_preflight.py --commit "$GITHUB_SHA"
       - name: Install CPU inference dependencies
         run: |
-          python3 -m venv /tmp/aiaj-eval
-          /tmp/aiaj-eval/bin/python -m pip install --disable-pip-version-check torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m venv /tmp/aiaj-eval
+          /tmp/aiaj-eval/bin/python -m pip install --disable-pip-version-check torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
           /tmp/aiaj-eval/bin/python -m pip install --disable-pip-version-check transformers==4.51.3 safetensors==0.5.3
       - name: Run actual paired model inference
         env:
@@ -29,6 +34,8 @@ jobs:
           HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
           TOKENIZERS_PARALLELISM: 'false'
         run: /tmp/aiaj-eval/bin/python scripts/behavior_eval.py --output reports/behavior
+      - name: Verify evidence and produce review queue
+        run: python scripts/behavior_review.py reports/behavior --expected-commit "$GITHUB_SHA"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:

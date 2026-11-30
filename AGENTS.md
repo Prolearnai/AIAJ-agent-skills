@@ -28,3 +28,7 @@ For scoped evaluation select Vercel candidates for deployment and web performanc
 ## Activation CLI
 
 Use scripts/activate.py with activation.json and docs/activation.md for approved-only task routing, evaluation and immutable sync. Candidate routing is explicit and evaluation-only. Both the compatibility resolver and activate.py require structured review and exact evidence hashes. Machine consumers should use scripts/agent_handoff.py with an explicit reviewed commit and trusted profile. No auto-promotion or native host installation.
+
+## Phase 2
+
+Use docs/phase2.md and the bounded behavioral evaluation workflow. Review queues are not approvals. Require independent review, held-out/runtime evidence and the existing hash-bound review policy before production activation. Use project_preflight.py to inspect readiness without changing existing project or agent state.
