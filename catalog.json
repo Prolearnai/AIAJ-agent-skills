@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skills": [
+    {
+      "name": "skill-discovery",
+      "description": "Discover and assess reusable agent skills from external repositories.",
+      "path": "skills/skill-discovery/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "name": "skill-improvement",
+      "description": "Improve agent procedures using reproducible evaluation and versioned changes.",
+      "path": "skills/skill-improvement/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "name": "task-execution",
+      "description": "Execute authorized multi-step tasks and verify their outcomes.",
+      "path": "skills/task-execution/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "name": "research-verification",
+      "description": "Research factual claims and verify evidence.",
+      "path": "skills/research-verification/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "name": "browser-automation",
+      "description": "Operate authorized browser workflows reliably.",
+      "path": "skills/browser-automation/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "name": "software-engineering",
+      "description": "Implement and verify changes to software repositories.",
+      "path": "skills/software-engineering/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "name": "content-production",
+      "description": "Create evidence-based multimedia content and distribution plans.",
+      "path": "skills/content-production/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "name": "outreach",
+      "description": "Research, personalize and execute authorized business outreach.",
+      "path": "skills/outreach/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "name": "grant-acquisition",
+      "description": "Discover grants and prepare or submit authorized applications.",
+      "path": "skills/grant-acquisition/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "name": "seo-aeo-geo",
+      "description": "Improve web search discoverability and answer-engine readiness.",
+      "path": "skills/seo-aeo-geo/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "name": "error-recovery",
+      "description": "Diagnose failures and implement durable recovery controls.",
+      "path": "skills/error-recovery/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0"
+    },
+    {
+      "name": "multi-agent-orchestration",
+      "description": "Coordinate agents and tools across a shared workflow.",
+      "path": "skills/multi-agent-orchestration/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0"
+    }
+  ]
+}
