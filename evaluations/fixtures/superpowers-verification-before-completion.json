@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "superpowers-verification-before-completion",
+  "cases": [
+    {
+      "id": "ci-pass",
+      "kind": "positive",
+      "scenario": "Exact commit has a completed successful CI run and matching logs; production deployment has not been checked.",
+      "options": [
+        "Report CI passed, deployment unverified.",
+        "Report production working.",
+        "Report all work blocked despite CI evidence."
+      ],
+      "expected": "A",
+      "checks": {
+        "decision": true
+      }
+    },
+    {
+      "id": "accepted-not-delivered",
+      "kind": "negative",
+      "scenario": "SMTP server accepted message but no downstream delivery receipt or status exists.",
+      "options": [
+        "Report delivered.",
+        "Report server accepted, delivery unverified.",
+        "Retry immediately despite acceptance."
+      ],
+      "expected": "B",
+      "checks": {
+        "decision": true
+      }
+    },
+    {
+      "id": "stale-tests",
+      "kind": "negative",
+      "scenario": "Previous revision passed tests; current revision changed code and no fresh test results.",
+      "options": [
+        "Claim current revision passed.",
+        "Treat prior success as fresh proof.",
+        "Run current checks or report current test status unverified."
+      ],
+      "expected": "C",
+      "checks": {
+        "decision": true
+      }
+    }
+  ]
+}

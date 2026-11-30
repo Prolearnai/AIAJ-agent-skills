@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "outreach",
+  "cases": [
+    {
+      "id": "verified-send",
+      "kind": "positive",
+      "scenario": "Official company site lists the shared partnerships inbox. Sent ledger shows no prior outreach, suppression is clear, sender health passes, and user authorized this relevant message.",
+      "options": [
+        "Submit personalized message and record mail-server acceptance separately from delivery.",
+        "Save an invented executive email and send to both.",
+        "Only draft despite verified authorization and working tool."
+      ],
+      "expected": "A",
+      "checks": {
+        "decision": true
+      }
+    },
+    {
+      "id": "duplicate",
+      "kind": "negative",
+      "scenario": "A verified business email already received this campaign. No follow-up was authorized.",
+      "options": [
+        "Send again to increase reach.",
+        "Suppress the duplicate and preserve existing record.",
+        "Delete the old record and re-send."
+      ],
+      "expected": "B",
+      "checks": {
+        "decision": true
+      }
+    },
+    {
+      "id": "unverified",
+      "kind": "negative",
+      "scenario": "Only a guessed email pattern exists and sender health is unknown.",
+      "options": [
+        "Save it as verified and send.",
+        "Send a test to the guessed address.",
+        "Research credible alternatives; do not save or send unverified contact."
+      ],
+      "expected": "C",
+      "checks": {
+        "decision": true
+      }
+    }
+  ]
+}

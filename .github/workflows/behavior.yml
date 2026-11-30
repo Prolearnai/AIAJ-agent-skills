@@ -1,0 +1,38 @@
+name: Phase 2 behavioral evaluation
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/behavior_eval.py
+      - evaluations/fixtures/**
+      - .github/workflows/behavior.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -v
+      - name: Install CPU inference dependencies
+        run: |
+          python3 -m venv /tmp/aiaj-eval
+          /tmp/aiaj-eval/bin/python -m pip install --disable-pip-version-check torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          /tmp/aiaj-eval/bin/python -m pip install --disable-pip-version-check transformers==4.51.3 safetensors==0.5.3
+      - name: Run actual paired model inference
+        env:
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+          TOKENIZERS_PARALLELISM: 'false'
+        run: /tmp/aiaj-eval/bin/python scripts/behavior_eval.py --output reports/behavior
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: paired-behavior-evidence
+          path: reports/behavior
+          if-no-files-found: warn
+          retention-days: 7
