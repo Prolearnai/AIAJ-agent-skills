@@ -585,6 +585,36 @@
         "blob": "09d76b79dd4080fe4dcc9bfb3c54d05dbff8a563",
         "path": "skills/writing-skills/SKILL.md"
       }
+    },
+    {
+      "name": "supabase",
+      "description": "Develop, diagnose and verify Supabase applications, migrations, authentication, storage, RLS, Edge Functions and integrations with least-privilege access.",
+      "path": "skills/supabase/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/supabase/agent-skills",
+        "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+        "license": "MIT",
+        "upstream_version": "0.1.2",
+        "blob": "66093e0a0f8d9268094c1a4b38c04419b787ca89",
+        "path": "skills/supabase/SKILL.md"
+      }
+    },
+    {
+      "name": "supabase-postgres-best-practices",
+      "description": "Design and optimize PostgreSQL schemas, queries, indexes, pooling, tenant security, concurrency, job processing and diagnostics using measured evidence.",
+      "path": "skills/supabase-postgres-best-practices/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/supabase/agent-skills",
+        "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+        "license": "MIT",
+        "upstream_version": "1.1.1",
+        "blob": "6400792389dfcc82c81953054e546bd72ebcd259",
+        "path": "skills/supabase-postgres-best-practices/SKILL.md"
+      }
     }
   ]
 }
