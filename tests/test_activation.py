@@ -157,6 +157,16 @@ class ActivationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             entries(self.root)
 
+    def test_explicit_profile_blocks_cross_profile_skill_injection(self):
+        extra = {"name": "other", "path": "skills/other/SKILL.md", "status": "candidate", "version": "0.1"}
+        p = self.root / extra["path"]
+        p.parent.mkdir(parents=True)
+        p.write_text("other candidate")
+        self.write("catalog.json", {"skills": [self.entry, extra]})
+        r = route(self.root, "demo other", profile="demo", evaluation=True)
+        self.assertEqual([s["name"] for s in r["selected"]], ["demo"])
+        self.assertEqual(route(self.root, "other", evaluation=True)["selected"][0]["name"], "other")
+
 
 if __name__ == "__main__":
     unittest.main()

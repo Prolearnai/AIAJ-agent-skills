@@ -130,7 +130,8 @@ def route(root, task, profile=None, host="generic", evaluation=False, limit=6):
     require(all(n in es for ns in cfg["profiles"].values() for n in ns), "Unknown configured skill")
     tokens = set(re.findall(r"[a-z0-9]+", task.lower()))
     normalized = " ".join(re.findall(r"[a-z0-9]+", task.lower()))
-    if profile:
+    explicit_profile = profile is not None
+    if explicit_profile:
         require(profile in cfg["profiles"], "Unknown project profile")
     else:
         matches = [(sum(bool(re.search(r"\b" + re.escape(t) + r"\b", normalized)) for t in terms), p)
@@ -139,10 +140,11 @@ def route(root, task, profile=None, host="generic", evaluation=False, limit=6):
         profile = best[0][1] if best and best[0][0] else None
     ranked = list(cfg["profiles"].get(profile, []))
     # Only exact phrase name matches outside curated profiles; unknown tasks abstain.
-    for n in sorted(es):
-        phrase = n.replace("-", " ")
-        if re.search(r"\b" + re.escape(phrase) + r"\b", normalized) and n not in ranked:
-            ranked.append(n)
+    if not explicit_profile:
+        for n in sorted(es):
+            phrase = n.replace("-", " ")
+            if re.search(r"\b" + re.escape(phrase) + r"\b", normalized) and n not in ranked:
+                ranked.append(n)
     selected, blocked = [], []
     for n in ranked:
         if len(selected) >= limit:
