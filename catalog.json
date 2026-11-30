@@ -615,6 +615,496 @@
         "blob": "6400792389dfcc82c81953054e546bd72ebcd259",
         "path": "skills/supabase-postgres-best-practices/SKILL.md"
       }
+    },
+    {
+      "name": "firecrawl",
+      "description": "Route live web research to the smallest authorized Firecrawl operation with source and cost controls.",
+      "path": "skills/firecrawl/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "a8baff5d20669ac6dfc8cda522a7a1de4d4fd5be",
+        "path": "skills/core/firecrawl/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-agent",
+      "description": "Run bounded autonomous web extraction with explicit data schemas and job verification.",
+      "path": "skills/firecrawl-agent/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "eb6ab4284d9c01dba300a7bb6703d1175cd76293",
+        "path": "skills/core/firecrawl-agent/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-alexandria",
+      "description": "Discover and use structured web data providers through their actual capability contracts.",
+      "path": "skills/firecrawl-alexandria/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "9e144fe5eba9a14d32b682de0142773fd3925f2f",
+        "path": "skills/core/firecrawl-alexandria/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-crawl",
+      "description": "Collect a bounded section of a website with terminal job and coverage verification.",
+      "path": "skills/firecrawl-crawl/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "e2286572f689c59fc5cdec74bc681da0261d81ac",
+        "path": "skills/core/firecrawl-crawl/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-developer-index",
+      "description": "Find version-specific developer documentation, fixes and repository evidence.",
+      "path": "skills/firecrawl-developer-index/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "565b4f063e4d466bf5b74fb0e258db43b987510e",
+        "path": "skills/core/firecrawl-developer-index/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-download",
+      "description": "Create an authorized bounded offline reference collection of website pages.",
+      "path": "skills/firecrawl-download/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "7947e2b9a0b40449b39939ec37f75072bba4254d",
+        "path": "skills/core/firecrawl-download/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-interact",
+      "description": "Use a minimal authorized browser session to access dynamic content after scraping.",
+      "path": "skills/firecrawl-interact/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "0250e793d3185d19ddc25c3ea564cf8c7b1d59b9",
+        "path": "skills/core/firecrawl-interact/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-map",
+      "description": "Discover relevant website URLs with bounded scope before extraction.",
+      "path": "skills/firecrawl-map/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "4742ccad267798e42982be5fe2021a85d02dd80b",
+        "path": "skills/core/firecrawl-map/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-monitor",
+      "description": "Configure authorized web change monitoring with explicit triggers and deduplicated notifications.",
+      "path": "skills/firecrawl-monitor/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "d9ceb1d5400dbfa73f501aa0350534331336251b",
+        "path": "skills/core/firecrawl-monitor/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-parse",
+      "description": "Extract text or structured facts from authorized files while protecting sensitive content.",
+      "path": "skills/firecrawl-parse/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "849448c1b8d0e95b3993816c2771f5963e056ae1",
+        "path": "skills/core/firecrawl-parse/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-research-index",
+      "description": "Retrieve scholarly literature through paper-index discovery and primary-source verification.",
+      "path": "skills/firecrawl-research-index/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "fe09a91a7e8afbfeb4acbe30cc00250287ec7d16",
+        "path": "skills/core/firecrawl-research-index/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-scrape",
+      "description": "Extract source-backed webpage evidence or structured provider records with freshness checks.",
+      "path": "skills/firecrawl-scrape/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "e71d409a8853efb9e4ae6c51744e22b0aafa44f6",
+        "path": "skills/core/firecrawl-scrape/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-search",
+      "description": "Discover relevant primary web sources and structured data capabilities without redundant requests.",
+      "path": "skills/firecrawl-search/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "fccbeb6c6267756e352a2fa5c403305608e55486",
+        "path": "skills/core/firecrawl-search/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-build",
+      "description": "Integrate Firecrawl into applications with secure configuration and real end-to-end verification.",
+      "path": "skills/firecrawl-build/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "2d190209c1f0c50392ada4c9ae09604a334cb13d",
+        "path": "skills/build/firecrawl-build/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-build-onboarding",
+      "description": "Configure authorized Firecrawl credentials and SDKs for an application without exposing secrets.",
+      "path": "skills/firecrawl-build-onboarding/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "522cbef98ebde30e8477ac3b58552a15fcc2b770",
+        "path": "skills/build/firecrawl-build-onboarding/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-build-scrape",
+      "description": "Integrate single-page extraction with bounded caching, validation and source liveness checks.",
+      "path": "skills/firecrawl-build-scrape/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "deb25772c77237c7d43baf601e83422f4ad4678d",
+        "path": "skills/build/firecrawl-build-scrape/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-build-search",
+      "description": "Integrate web discovery into applications with ranked results, selective extraction and provenance.",
+      "path": "skills/firecrawl-build-search/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "5595695e47cd703e429a899523650c6abd743178",
+        "path": "skills/build/firecrawl-build-search/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-build-interact",
+      "description": "Integrate scoped dynamic browser flows after extraction with session and side-effect controls.",
+      "path": "skills/firecrawl-build-interact/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "66bcf97b6a36ce1b85f3d0c25716e0c349a5e422",
+        "path": "skills/build/firecrawl-build-interact/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-business-contacts",
+      "description": "Verify published business contacts from official organizational sources before saving or outreach.",
+      "path": "skills/firecrawl-business-contacts/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "c205fb0f76fc1ec51c7cdcd9dad37ffbf2076c52",
+        "path": "skills/workflows/firecrawl-business-contacts/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-company-directories",
+      "description": "Extract deduplicated organization lists from authorized directories with source-level provenance.",
+      "path": "skills/firecrawl-company-directories/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "aae6da67e208d358ff14a10774add4e8f6d03efe",
+        "path": "skills/workflows/firecrawl-company-directories/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-competitive-intel",
+      "description": "Compare competitor features, public pricing and changes with dated evidence.",
+      "path": "skills/firecrawl-competitive-intel/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "e9d13db5714cd10c1c853f612cfdde232e017a42",
+        "path": "skills/workflows/firecrawl-competitive-intel/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-dashboard-reporting",
+      "description": "Extract authorized dashboard metrics into source-backed reports with date and scope verification.",
+      "path": "skills/firecrawl-dashboard-reporting/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "b6b202128f0a2219cfdea1e4da695015446072a1",
+        "path": "skills/workflows/firecrawl-dashboard-reporting/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-deep-research",
+      "description": "Produce rigorous multi-source analysis with primary evidence, opposing findings and explicit uncertainty.",
+      "path": "skills/firecrawl-deep-research/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "76c907214156746fda6c88415a6a68d35a32079c",
+        "path": "skills/workflows/firecrawl-deep-research/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-demo-walkthrough",
+      "description": "Inspect authorized product flows and document reproducible user-experience observations.",
+      "path": "skills/firecrawl-demo-walkthrough/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "3858f7116657361ce11d61a200ad856481f92726",
+        "path": "skills/workflows/firecrawl-demo-walkthrough/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-job-postings",
+      "description": "Find and verify current job openings matched to supplied qualifications and constraints.",
+      "path": "skills/firecrawl-job-postings/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "63a663d85b30261c834368817ef7ce44be6609f1",
+        "path": "skills/workflows/firecrawl-job-postings/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-knowledge-base",
+      "description": "Build an authorized source-traceable knowledge corpus for retrieval and reference.",
+      "path": "skills/firecrawl-knowledge-base/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "379c06f288d8047c8545e7c8c21064240e796a2c",
+        "path": "skills/workflows/firecrawl-knowledge-base/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-knowledge-ingest",
+      "description": "Export permitted documentation and help-center sections into structured reference artifacts.",
+      "path": "skills/firecrawl-knowledge-ingest/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "d8072eb685abcecd665234f33aa168a567f9f4b2",
+        "path": "skills/workflows/firecrawl-knowledge-ingest/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-lead-gen",
+      "description": "Discover and qualify business prospects with sourced professional evidence and strict contact verification.",
+      "path": "skills/firecrawl-lead-gen/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "1be5b7df679f7bebf4dbd59c17dc6ce02764b13b",
+        "path": "skills/workflows/firecrawl-lead-gen/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-lead-research",
+      "description": "Enrich named organizations and professional contacts with current verified business context.",
+      "path": "skills/firecrawl-lead-research/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "b0b466c2a75f7433c0729a868f9405dabc06e767",
+        "path": "skills/workflows/firecrawl-lead-research/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-market-research",
+      "description": "Analyze market conditions and companies with dated, comparable primary-source evidence.",
+      "path": "skills/firecrawl-market-research/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "ee00356e9bcc444ee14cc4981dbe5b7bf44265d1",
+        "path": "skills/workflows/firecrawl-market-research/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-qa",
+      "description": "Test authorized website functionality and document reproducible defects with severity and evidence.",
+      "path": "skills/firecrawl-qa/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "c5994591ab2a4d87a7f39fd5d5a5ceef9ade7fef",
+        "path": "skills/workflows/firecrawl-qa/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-research-papers",
+      "description": "Synthesize research papers with verified study details, citation trails and coverage limits.",
+      "path": "skills/firecrawl-research-papers/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "7d0f321f3fee6c41af00b55266ec04830e3d2b13",
+        "path": "skills/workflows/firecrawl-research-papers/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-seo-audit",
+      "description": "Audit on-page and technical SEO using source evidence and prioritized verifiable fixes.",
+      "path": "skills/firecrawl-seo-audit/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "6a76c5954cf48dded6765da78e707faef1ae40b6",
+        "path": "skills/workflows/firecrawl-seo-audit/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-website-design-clone",
+      "description": "Document a reference website's visual system for authorized original design and brand implementation.",
+      "path": "skills/firecrawl-website-design-clone/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "8e2e2296e0ac2e44f67dc054700f0dc3342f7146",
+        "path": "skills/workflows/firecrawl-website-design-clone/SKILL.md"
+      }
+    },
+    {
+      "name": "firecrawl-workflows",
+      "description": "Select and execute an evidence-based Firecrawl business workflow appropriate to the requested deliverable.",
+      "path": "skills/firecrawl-workflows/SKILL.md",
+      "status": "candidate",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/firecrawl/skills",
+        "commit": "1d4b0728d0f448cafef2eb8370c907fde7cb6f42",
+        "license": "ISC",
+        "blob": "3aaba551c0b90d98c6691588761a13c126788522",
+        "path": "skills/workflows/firecrawl-workflows/SKILL.md"
+      }
     }
   ]
 }

@@ -16,3 +16,7 @@ For scoped evaluation, use `superpowers-using-superpowers` to choose the relevan
 ## Supabase and PostgreSQL candidates
 
 For scoped evaluation, use `supabase` on Supabase development, access control and service troubleshooting, and `supabase-postgres-best-practices` before PostgreSQL queries, migrations, schema, security, performance and worker-queue changes. Combine with Superpowers debugging, testing and verification candidates. Verify project identity and authorization before database operations. Never bypass RLS, TLS or tenant isolation to make a test pass; distinguish database receipts from external delivery. See docs/supabase-integration.md.
+
+## Firecrawl web research candidates
+
+For scoped evaluation, select `firecrawl` for core web work, `firecrawl-build` for application code and `firecrawl-workflows` for business deliverables; then load the narrow task-specific candidate. Prefer the actual authorized connector and current tool schema. Combine with research-verification, outreach, grant-acquisition, SEO-AEO-GEO, Superpowers verification and Supabase queue/ledger procedures where applicable. Never save unverified contacts, guess addresses, duplicate outreach, claim active listings from cache alone, bypass access controls, or incur unapproved charges. Do not send feedback/telemetry simply because upstream recommends it. See docs/firecrawl-integration.md.
